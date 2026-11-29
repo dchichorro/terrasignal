@@ -26,7 +26,7 @@ Location: 37.1958, 96.6398 · https://earthquake.usgs.gov/earthquakes/eventpage/
     <category term="earthquake"/>
     <content type="text">Earthquake, Russia — COPERNICUS-READY
 Russia · earthquake · opened 2026-11-28
-Demand 53.7/100 · tasking gap 39 · serviceable from free data 14
+Demand 53.6/100 · tasking gap 39 · serviceable from free data 14
 Free supply: Sentinel-2 no pass · Sentinel-1 last pass 0.1 d ago (no Sentinel-2 pass in the event window)
 Recommended: VHR damage assessment (30–50 cm tasking + grading) over ~2,827 km² — indicative €99k
 Location: 53.7048, 157.9928 · http://www.gdacs.org/report.aspx?eventtype=EQ&amp;eventid=1579763</content>
@@ -39,7 +39,7 @@ Location: 53.7048, 157.9928 · http://www.gdacs.org/report.aspx?eventtype=EQ&amp
     <category term="earthquake"/>
     <content type="text">Earthquake M4.5, Manhattan Beach, CA — PARTIAL
 7 km WSW of Manhattan Beach, CA · earthquake · opened 2026-11-28
-Demand 47.8/100 · tasking gap 40 · serviceable from free data 8
+Demand 47.7/100 · tasking gap 40 · serviceable from free data 8
 Free supply: Sentinel-2 last pass 1.1 d ago, 98.2% cloud (free optical passes are cloud-covered)
 Recommended: Commercial SAR tasking (sub-metre, all-weather) over ~2,827 km² — indicative €87k
 Location: 33.8520, -118.4703 · https://earthquake.usgs.gov/earthquakes/eventpage/ci41581512</content>
@@ -52,7 +52,7 @@ Location: 33.8520, -118.4703 · https://earthquake.usgs.gov/earthquakes/eventpag
     <category term="earthquake"/>
     <content type="text">Earthquake, Off E. Coast Of N. Island, N.Z. — TASKING GAP
 Off E. Coast Of N. Island, N.Z. · earthquake · opened 2026-11-28
-Demand 48.6/100 · tasking gap 49 · serviceable from free data 0
+Demand 48.5/100 · tasking gap 49 · serviceable from free data 0
 Free supply: Sentinel-2 no pass (no Sentinel-2 pass in the event window)
 Recommended: VHR optical tasking (30–50 cm) over ~2,827 km² — indicative €71k
 Location: -35.8894, 178.3801 · http://www.gdacs.org/report.aspx?eventtype=EQ&amp;eventid=1579796</content>
@@ -65,7 +65,7 @@ Location: -35.8894, 178.3801 · http://www.gdacs.org/report.aspx?eventtype=EQ&am
     <category term="earthquake"/>
     <content type="text">Earthquake, South Of Sumbawa, Indonesia — COPERNICUS-READY
 South Of Sumbawa, Indonesia · earthquake · opened 2026-11-26
-Demand 44.8/100 · tasking gap 33 · serviceable from free data 12
+Demand 44.7/100 · tasking gap 33 · serviceable from free data 12
 Free supply: Sentinel-2 last pass 0.1 d ago, 30.6% cloud
 Recommended: VHR damage assessment (30–50 cm tasking + grading) over ~2,827 km² — indicative €99k
 Location: -10.5618, 117.1955 · http://www.gdacs.org/report.aspx?eventtype=EQ&amp;eventid=1579362</content>
@@ -78,7 +78,7 @@ Location: -10.5618, 117.1955 · http://www.gdacs.org/report.aspx?eventtype=EQ&am
     <category term="earthquake"/>
     <content type="text">Earthquake, Revilla Gigedo Islands Region — TASKING GAP
 Revilla Gigedo Islands Region · earthquake · opened 2026-11-26
-Demand 45.2/100 · tasking gap 45 · serviceable from free data 0
+Demand 45.1/100 · tasking gap 45 · serviceable from free data 0
 Free supply: Sentinel-2 no pass (no Sentinel-2 pass in the event window)
 Recommended: VHR optical tasking (30–50 cm) over ~2,827 km² — indicative €71k
 Location: 19.8135, -109.2958 · http://www.gdacs.org/report.aspx?eventtype=EQ&amp;eventid=1579445</content>
@@ -91,7 +91,7 @@ Location: 19.8135, -109.2958 · http://www.gdacs.org/report.aspx?eventtype=EQ&am
     <category term="earthquake"/>
     <content type="text">Earthquake, Balleny Islands Region — TASKING GAP
 Balleny Islands Region · earthquake · opened 2026-11-25
-Demand 42.8/100 · tasking gap 43 · serviceable from free data 0
+Demand 42.7/100 · tasking gap 43 · serviceable from free data 0
 Free supply: Sentinel-2 no pass (no Sentinel-2 pass in the event window)
 Recommended: VHR optical tasking (30–50 cm) over ~2,827 km² — indicative €71k
 Location: -63.0918, 170.9371 · http://www.gdacs.org/report.aspx?eventtype=EQ&amp;eventid=1579132</content>
@@ -130,7 +130,7 @@ Location: -13.5846, 172.2672 · https://earthquake.usgs.gov/earthquakes/eventpag
     <category term="wildfires"/>
     <content type="text">Prescribed Fire STEELY MILL RX, El Dorado, California — PARTIAL
 wildfires · opened 2026-11-16
-Demand 88.6/100 · tasking gap 49 · serviceable from free data 39
+Demand 88.5/100 · tasking gap 49 · serviceable from free data 39
 Free supply: Sentinel-2 last pass 3.1 d ago, 85% cloud · Sentinel-1 last pass 5.1 d ago (free optical passes are cloud-covered)
 Recommended: VHR optical tasking (30–50 cm) over ~707 km² — indicative €18k
 Location: 38.6194, -120.5002 · https://irwin.doi.gov/observer/incidents/2026-CAENF-035548</content>
@@ -143,7 +143,7 @@ Location: 38.6194, -120.5002 · https://irwin.doi.gov/observer/incidents/2026-CA
     <category term="wildfires"/>
     <content type="text">Prescribed Fire Compartment 170 RX, Greene, Georgia — PARTIAL
 wildfires · opened 2026-11-09
-Demand 67.9/100 · tasking gap 40 · serviceable from free data 28
+Demand 67.8/100 · tasking gap 40 · serviceable from free data 27
 Free supply: Sentinel-2 last pass 3.1 d ago, 94.7% cloud · Sentinel-1 last pass 7.1 d ago (free optical passes are cloud-covered)
 Recommended: VHR optical tasking (30–50 cm) over ~707 km² — indicative €18k
 Location: 33.7473, -83.2594 · https://irwin.doi.gov/observer/incidents/2026-GACHF-260217</content>
@@ -156,7 +156,7 @@ Location: 33.7473, -83.2594 · https://irwin.doi.gov/observer/incidents/2026-GAC
     <category term="wildfires"/>
     <content type="text">Prescribed Fire 3R RX - KRUMM MP, Stevens, Washington — PARTIAL
 wildfires · opened 2026-10-26
-Demand 41.1/100 · tasking gap 25 · serviceable from free data 16
+Demand 41/100 · tasking gap 25 · serviceable from free data 16
 Free supply: Sentinel-2 last pass 3.1 d ago, 96% cloud · Sentinel-1 last pass 9.1 d ago (free optical passes are cloud-covered)
 Recommended: VHR optical tasking (30–50 cm) over ~707 km² — indicative €18k
 Location: 48.4021, -117.5331 · https://irwin.doi.gov/observer/incidents/2026-WACOF-002229</content>
@@ -169,7 +169,7 @@ Location: 48.4021, -117.5331 · https://irwin.doi.gov/observer/incidents/2026-WA
     <category term="manual-events"/>
     <content type="text">Mass Movement in Manteigas, Portugal — PARTIAL
 Portugal · manual-events · opened 2026-11-20 · Copernicus EMS EMSR937 active
-Demand 67.5/100 · tasking gap 43 · serviceable from free data 25
+Demand 67.4/100 · tasking gap 43 · serviceable from free data 25
 Free supply: Sentinel-2 last pass 3.1 d ago, 90.8% cloud · Sentinel-1 last pass 5.1 d ago (free optical passes are cloud-covered)
 Recommended: VHR optical tasking (30–50 cm) over ~314 km² — indicative €8k
 Location: 40.4072, -7.5448 · https://mapping.emergency.copernicus.eu/activations/EMSR937/</content>
