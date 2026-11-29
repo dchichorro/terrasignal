@@ -26,7 +26,7 @@ Location: 45.6816, 26.4521 · https://earthquake.usgs.gov/earthquakes/eventpage/
     <category term="manual-events"/>
     <content type="text">Mass Movement in Manteigas, Portugal — PARTIAL
 Portugal · manual-events · opened 2026-11-20 · Copernicus EMS EMSR937 active
-Demand 67.9/100 · tasking gap 43 · serviceable from free data 25
+Demand 67.8/100 · tasking gap 43 · serviceable from free data 25
 Free supply: Sentinel-2 last pass 2.9 d ago, 90.8% cloud · Sentinel-1 last pass 4.9 d ago (free optical passes are cloud-covered)
 Recommended: VHR optical tasking (30–50 cm) over ~314 km² — indicative €8k
 Location: 40.4072, -7.5448 · https://mapping.emergency.copernicus.eu/activations/EMSR937/</content>
