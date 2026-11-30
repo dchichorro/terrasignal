@@ -13,7 +13,7 @@
     <category term="earthquake"/>
     <content type="text">Earthquake M5.9, Yanglong, China — COPERNICUS-READY
 238 km SW of Yanglong, China · earthquake · opened 2026-11-21
-Demand 64.8/100 · tasking gap 47 · serviceable from free data 18
+Demand 64.7/100 · tasking gap 47 · serviceable from free data 18
 Free supply: Sentinel-2 last pass 1.9 d ago, 0.4% cloud · Sentinel-1 last pass 3.9 d ago
 Recommended: VHR damage assessment (30–50 cm tasking + grading) over ~2,827 km² — indicative €99k
 Location: 37.1958, 96.6398 · https://earthquake.usgs.gov/earthquakes/eventpage/us6000ucly</content>
@@ -26,7 +26,7 @@ Location: 37.1958, 96.6398 · https://earthquake.usgs.gov/earthquakes/eventpage/
     <category term="earthquake"/>
     <content type="text">Earthquake, Rat Islands, Aleutian Islands — TASKING GAP
 Rat Islands, Aleutian Islands · earthquake · opened 2026-11-30
-Demand 54.8/100 · tasking gap 55 · serviceable from free data 0
+Demand 54.7/100 · tasking gap 55 · serviceable from free data 0
 Free supply: Sentinel-2 no pass (no Sentinel-2 pass in the event window)
 Recommended: VHR optical tasking (30–50 cm) over ~2,827 km² — indicative €71k
 Location: 51.7667, 177.0082 · http://www.gdacs.org/report.aspx?eventtype=EQ&amp;eventid=1580032</content>
@@ -39,7 +39,7 @@ Location: 51.7667, 177.0082 · http://www.gdacs.org/report.aspx?eventtype=EQ&amp
     <category term="earthquake"/>
     <content type="text">Earthquake, Russia — COPERNICUS-READY
 Russia · earthquake · opened 2026-11-28
-Demand 52.1/100 · tasking gap 37 · serviceable from free data 15
+Demand 52/100 · tasking gap 37 · serviceable from free data 15
 Free supply: Sentinel-2 last pass -0.1 d ago, 83.3% cloud · Sentinel-1 last pass 0.9 d ago (free optical passes are cloud-covered)
 Recommended: VHR damage assessment (30–50 cm tasking + grading) over ~2,827 km² — indicative €99k
 Location: 53.7048, 157.9928 · http://www.gdacs.org/report.aspx?eventtype=EQ&amp;eventid=1579763</content>
@@ -52,7 +52,7 @@ Location: 53.7048, 157.9928 · http://www.gdacs.org/report.aspx?eventtype=EQ&amp
     <category term="earthquake"/>
     <content type="text">Earthquake, Off E. Coast Of N. Island, N.Z. — TASKING GAP
 Off E. Coast Of N. Island, N.Z. · earthquake · opened 2026-11-28
-Demand 47.2/100 · tasking gap 47 · serviceable from free data 0
+Demand 47.1/100 · tasking gap 47 · serviceable from free data 0
 Free supply: Sentinel-2 no pass (no Sentinel-2 pass in the event window)
 Recommended: VHR optical tasking (30–50 cm) over ~2,827 km² — indicative €71k
 Location: -35.8894, 178.3801 · http://www.gdacs.org/report.aspx?eventtype=EQ&amp;eventid=1579796</content>
@@ -60,7 +60,7 @@ Location: -35.8894, 178.3801 · http://www.gdacs.org/report.aspx?eventtype=EQ&am
   <entry>
     <id>urn:terrasignal:USGS_ci41581512</id>
     <title>[COPERNICUS-READY] Earthquake M4.5, Manhattan Beach, CA — €99k tasking</title>
-    <updated>2026-11-30T09:10:12.846Z</updated>
+    <updated>2026-11-30T10:03:34.876Z</updated>
     <link href="https://dchichorro.github.io/terrasignal/radar.html#event=USGS_ci41581512"/>
     <category term="earthquake"/>
     <content type="text">Earthquake M4.5, Manhattan Beach, CA — COPERNICUS-READY
@@ -117,7 +117,7 @@ Location: -17.7049, 65.6995 · https://earthquake.usgs.gov/earthquakes/eventpage
     <category term="wildfires"/>
     <content type="text">Wildfire Little Ridge, Highland, Virginia — PARTIAL
 12 Miles SW from Monterey, VA · wildfires · opened 2026-11-20
-Demand 97.4/100 · tasking gap 53 · serviceable from free data 44
+Demand 97.2/100 · tasking gap 53 · serviceable from free data 44
 Free supply: Sentinel-2 last pass 1.9 d ago, 98.9% cloud · Sentinel-1 last pass 5.9 d ago (free optical passes are cloud-covered)
 Recommended: VHR optical tasking (30–50 cm) over ~707 km² — indicative €18k
 Location: 38.3136, -79.7914 · https://irwin.doi.gov/observer/incidents/2026-VAVAF-260139</content>
@@ -130,7 +130,7 @@ Location: 38.3136, -79.7914 · https://irwin.doi.gov/observer/incidents/2026-VAV
     <category term="wildfires"/>
     <content type="text">Prescribed Fire Compartment 170 RX, Greene, Georgia — PARTIAL
 wildfires · opened 2026-11-09
-Demand 65.9/100 · tasking gap 36 · serviceable from free data 30
+Demand 65.8/100 · tasking gap 36 · serviceable from free data 30
 Free supply: Sentinel-2 last pass 3.9 d ago, 94.7% cloud · Sentinel-1 last pass 0.9 d ago (free optical passes are cloud-covered)
 Recommended: VHR optical tasking (30–50 cm) over ~707 km² — indicative €18k
 Location: 33.7473, -83.2594 · https://irwin.doi.gov/observer/incidents/2026-GACHF-260217</content>
