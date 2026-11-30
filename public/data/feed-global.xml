@@ -13,8 +13,8 @@
     <category term="earthquake"/>
     <content type="text">Earthquake M5.9, Yanglong, China — COPERNICUS-READY
 238 km SW of Yanglong, China · earthquake · opened 2026-11-21
-Demand 65.7/100 · tasking gap 47 · serviceable from free data 19
-Free supply: Sentinel-2 last pass 1.5 d ago, 0.4% cloud · Sentinel-1 last pass 3.5 d ago
+Demand 65.6/100 · tasking gap 47 · serviceable from free data 19
+Free supply: Sentinel-2 last pass 1.6 d ago, 0.4% cloud · Sentinel-1 last pass 3.6 d ago
 Recommended: VHR damage assessment (30–50 cm tasking + grading) over ~2,827 km² — indicative €99k
 Location: 37.1958, 96.6398 · https://earthquake.usgs.gov/earthquakes/eventpage/us6000ucly</content>
   </entry>
@@ -26,8 +26,8 @@ Location: 37.1958, 96.6398 · https://earthquake.usgs.gov/earthquakes/eventpage/
     <category term="earthquake"/>
     <content type="text">Earthquake, Russia — COPERNICUS-READY
 Russia · earthquake · opened 2026-11-28
-Demand 52.8/100 · tasking gap 39 · serviceable from free data 13
-Free supply: Sentinel-2 no pass · Sentinel-1 last pass 0.5 d ago (no Sentinel-2 pass in the event window)
+Demand 52.7/100 · tasking gap 39 · serviceable from free data 13
+Free supply: Sentinel-2 no pass · Sentinel-1 last pass 0.6 d ago (no Sentinel-2 pass in the event window)
 Recommended: VHR damage assessment (30–50 cm tasking + grading) over ~2,827 km² — indicative €99k
 Location: 53.7048, 157.9928 · http://www.gdacs.org/report.aspx?eventtype=EQ&amp;eventid=1579763</content>
   </entry>
@@ -40,7 +40,7 @@ Location: 53.7048, 157.9928 · http://www.gdacs.org/report.aspx?eventtype=EQ&amp
     <content type="text">Earthquake M4.5, Manhattan Beach, CA — PARTIAL
 7 km WSW of Manhattan Beach, CA · earthquake · opened 2026-11-28
 Demand 47/100 · tasking gap 40 · serviceable from free data 7
-Free supply: Sentinel-2 last pass 1.5 d ago, 98.2% cloud (free optical passes are cloud-covered)
+Free supply: Sentinel-2 last pass 1.6 d ago, 98.2% cloud (free optical passes are cloud-covered)
 Recommended: Commercial SAR tasking (sub-metre, all-weather) over ~2,827 km² — indicative €87k
 Location: 33.8520, -118.4703 · https://earthquake.usgs.gov/earthquakes/eventpage/ci41581512</content>
   </entry>
@@ -52,7 +52,7 @@ Location: 33.8520, -118.4703 · https://earthquake.usgs.gov/earthquakes/eventpag
     <category term="earthquake"/>
     <content type="text">Earthquake, Off E. Coast Of N. Island, N.Z. — TASKING GAP
 Off E. Coast Of N. Island, N.Z. · earthquake · opened 2026-11-28
-Demand 47.8/100 · tasking gap 48 · serviceable from free data 0
+Demand 47.7/100 · tasking gap 48 · serviceable from free data 0
 Free supply: Sentinel-2 no pass (no Sentinel-2 pass in the event window)
 Recommended: VHR optical tasking (30–50 cm) over ~2,827 km² — indicative €71k
 Location: -35.8894, 178.3801 · http://www.gdacs.org/report.aspx?eventtype=EQ&amp;eventid=1579796</content>
@@ -65,8 +65,8 @@ Location: -35.8894, 178.3801 · http://www.gdacs.org/report.aspx?eventtype=EQ&am
     <category term="earthquake"/>
     <content type="text">Earthquake, South Of Sumbawa, Indonesia — COPERNICUS-READY
 South Of Sumbawa, Indonesia · earthquake · opened 2026-11-26
-Demand 44.1/100 · tasking gap 33 · serviceable from free data 11
-Free supply: Sentinel-2 last pass 0.5 d ago, 30.6% cloud
+Demand 44/100 · tasking gap 33 · serviceable from free data 11
+Free supply: Sentinel-2 last pass 0.6 d ago, 30.6% cloud
 Recommended: VHR damage assessment (30–50 cm tasking + grading) over ~2,827 km² — indicative €99k
 Location: -10.5618, 117.1955 · http://www.gdacs.org/report.aspx?eventtype=EQ&amp;eventid=1579362</content>
   </entry>
@@ -78,7 +78,7 @@ Location: -10.5618, 117.1955 · http://www.gdacs.org/report.aspx?eventtype=EQ&am
     <category term="earthquake"/>
     <content type="text">Earthquake, Revilla Gigedo Islands Region — TASKING GAP
 Revilla Gigedo Islands Region · earthquake · opened 2026-11-26
-Demand 44.5/100 · tasking gap 44 · serviceable from free data 0
+Demand 44.4/100 · tasking gap 44 · serviceable from free data 0
 Free supply: Sentinel-2 no pass (no Sentinel-2 pass in the event window)
 Recommended: VHR optical tasking (30–50 cm) over ~2,827 km² — indicative €71k
 Location: 19.8135, -109.2958 · http://www.gdacs.org/report.aspx?eventtype=EQ&amp;eventid=1579445</content>
@@ -104,7 +104,7 @@ Location: -17.7049, 65.6995 · https://earthquake.usgs.gov/earthquakes/eventpage
     <category term="earthquake"/>
     <content type="text">Earthquake M6.5, Vanuatu region — TASKING GAP
 Vanuatu region · earthquake · opened 2026-11-23
-Demand 39.3/100 · tasking gap 39 · serviceable from free data 0
+Demand 39.2/100 · tasking gap 39 · serviceable from free data 0
 Free supply: Sentinel-2 no pass (no Sentinel-2 pass in the event window)
 Recommended: VHR optical tasking (30–50 cm) over ~2,827 km² — indicative €71k
 Location: -13.5846, 172.2672 · https://earthquake.usgs.gov/earthquakes/eventpage/us6000ucvm</content>
@@ -117,8 +117,8 @@ Location: -13.5846, 172.2672 · https://earthquake.usgs.gov/earthquakes/eventpag
     <category term="wildfires"/>
     <content type="text">Wildfire Little Ridge, Highland, Virginia — PARTIAL
 12 Miles SW from Monterey, VA · wildfires · opened 2026-11-20
-Demand 98.6/100 · tasking gap 52 · serviceable from free data 47
-Free supply: Sentinel-2 last pass 1.5 d ago, 98.9% cloud · Sentinel-1 last pass 5.5 d ago (free optical passes are cloud-covered)
+Demand 98.5/100 · tasking gap 52 · serviceable from free data 46
+Free supply: Sentinel-2 last pass 1.6 d ago, 98.9% cloud · Sentinel-1 last pass 5.6 d ago (free optical passes are cloud-covered)
 Recommended: VHR optical tasking (30–50 cm) over ~707 km² — indicative €18k
 Location: 38.3136, -79.7914 · https://irwin.doi.gov/observer/incidents/2026-VAVAF-260139</content>
   </entry>
@@ -130,8 +130,8 @@ Location: 38.3136, -79.7914 · https://irwin.doi.gov/observer/incidents/2026-VAV
     <category term="wildfires"/>
     <content type="text">Prescribed Fire Compartment 170 RX, Greene, Georgia — PARTIAL
 wildfires · opened 2026-11-09
-Demand 66.8/100 · tasking gap 41 · serviceable from free data 26
-Free supply: Sentinel-2 last pass 3.5 d ago, 94.7% cloud · Sentinel-1 last pass 7.5 d ago (free optical passes are cloud-covered)
+Demand 66.7/100 · tasking gap 41 · serviceable from free data 26
+Free supply: Sentinel-2 last pass 3.6 d ago, 94.7% cloud · Sentinel-1 last pass 7.6 d ago (free optical passes are cloud-covered)
 Recommended: VHR optical tasking (30–50 cm) over ~707 km² — indicative €18k
 Location: 33.7473, -83.2594 · https://irwin.doi.gov/observer/incidents/2026-GACHF-260217</content>
   </entry>
