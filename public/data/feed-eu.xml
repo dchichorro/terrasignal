@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>urn:terrasignal:leads:Europe</id>
   <title>TerraSignal tasking leads — Europe</title>
-  <updated>2026-12-02T12:00:00.000Z</updated>
+  <updated>2026-12-03T18:00:00.000Z</updated>
   <link rel="self" href="https://dchichorro.github.io/terrasignal/data/feed-eu.xml"/>
   <author><name>TerraSignal</name></author>
   <entry>
@@ -13,9 +13,22 @@
     <category term="earthquake"/>
     <content type="text">Earthquake M5.3, Comandău, Romania — COPERNICUS-READY
 16 km ESE of Comandău, Romania · earthquake · opened 2026-11-18
-Demand 29.8/100 · tasking gap 22 · serviceable from free data 8
-Free supply: Sentinel-2 last pass 2.1 d ago, 58.8% cloud · Sentinel-1 last pass 2.1 d ago
+Demand 28.7/100 · tasking gap 20 · serviceable from free data 8
+Free supply: Sentinel-2 last pass 0.3 d ago, 54.5% cloud · Sentinel-1 last pass 0.3 d ago
 Recommended: VHR damage assessment (30–50 cm tasking + grading) over ~2,827 km² — indicative €99k
 Location: 45.6902, 26.4453 · https://earthquake.usgs.gov/earthquakes/eventpage/us7000tyw8</content>
+  </entry>
+  <entry>
+    <id>urn:terrasignal:CEMS_EMSR937</id>
+    <title>[PARTIAL] Mass Movement in Manteigas, Portugal — €8k tasking</title>
+    <updated>2026-11-23T20:14:49.622Z</updated>
+    <link href="https://dchichorro.github.io/terrasignal/radar.html#event=CEMS_EMSR937"/>
+    <category term="manual-events"/>
+    <content type="text">Mass Movement in Manteigas, Portugal — PARTIAL
+Portugal · manual-events · opened 2026-11-20 · Copernicus EMS EMSR937 active
+Demand 58.4/100 · tasking gap 37 · serviceable from free data 21
+Free supply: Sentinel-2 last pass 4.3 d ago, 86.9% cloud · Sentinel-1 last pass 3.3 d ago (free optical passes are cloud-covered)
+Recommended: VHR optical tasking (30–50 cm) over ~314 km² — indicative €8k
+Location: 40.4072, -7.5448 · https://mapping.emergency.copernicus.eu/activations/EMSR937/</content>
   </entry>
 </feed>
