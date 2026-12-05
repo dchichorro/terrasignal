@@ -2,22 +2,9 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>urn:terrasignal:leads:Global</id>
   <title>TerraSignal tasking leads — Global</title>
-  <updated>2026-12-05T06:00:00.000Z</updated>
+  <updated>2026-12-05T18:00:00.000Z</updated>
   <link rel="self" href="https://dchichorro.github.io/terrasignal/data/feed-global.xml"/>
   <author><name>TerraSignal</name></author>
-  <entry>
-    <id>urn:terrasignal:GDACS_1001353_12</id>
-    <title>[TASKING GAP] Tropical cyclone BERTRAND-27 — €153k tasking</title>
-    <updated>2026-12-04T08:05:09.000Z</updated>
-    <link href="https://dchichorro.github.io/terrasignal/radar.html#event=GDACS_1001353_12"/>
-    <category term="severe-storms"/>
-    <content type="text">Tropical cyclone BERTRAND-27 — TASKING GAP
-severe-storms · opened 2026-12-03
-Demand 46.3/100 · tasking gap 46 · serviceable from free data 0
-Free supply: Sentinel-2 no pass (no Sentinel-2 pass in the event window)
-Recommended: Commercial SAR tasking (sub-metre, all-weather) over ~5,027 km² — indicative €153k
-Location: -5.2100, 86.1400 · http://www.gdacs.org/report.aspx?eventtype=TC&amp;eventid=1001353</content>
-  </entry>
   <entry>
     <id>urn:terrasignal:GDACS_1001354_4</id>
     <title>[PARTIAL] Tropical cyclone XAVIER-26, Solomon Islands — €153k tasking</title>
@@ -26,23 +13,23 @@ Location: -5.2100, 86.1400 · http://www.gdacs.org/report.aspx?eventtype=TC&amp;
     <category term="severe-storms"/>
     <content type="text">Tropical cyclone XAVIER-26, Solomon Islands — PARTIAL
 Solomon Islands · severe-storms · opened 2026-12-03
-Demand 46.8/100 · tasking gap 34 · serviceable from free data 12
-Free supply: Sentinel-2 last pass 1.9 d ago, 90.1% cloud (free optical passes are cloud-covered)
+Demand 46.2/100 · tasking gap 35 · serviceable from free data 12
+Free supply: Sentinel-2 last pass 2.3 d ago, 90.1% cloud (free optical passes are cloud-covered)
 Recommended: Commercial SAR tasking (sub-metre, all-weather) over ~5,027 km² — indicative €153k
 Location: -11.0000, 169.0000 · http://www.gdacs.org/report.aspx?eventtype=TC&amp;eventid=1001354</content>
   </entry>
   <entry>
-    <id>urn:terrasignal:GDACS_1581137_1750850</id>
-    <title>[TASKING GAP] Earthquake, Southern East Pacific Rise — €71k tasking</title>
-    <updated>2026-12-05T06:10:20.000Z</updated>
-    <link href="https://dchichorro.github.io/terrasignal/radar.html#event=GDACS_1581137_1750850"/>
-    <category term="earthquake"/>
-    <content type="text">Earthquake, Southern East Pacific Rise — TASKING GAP
-Southern East Pacific Rise · earthquake · opened 2026-12-05
-Demand 54.9/100 · tasking gap 55 · serviceable from free data 0
-Free supply: Sentinel-2 no pass (no Sentinel-2 pass in the event window)
-Recommended: VHR optical tasking (30–50 cm) over ~2,827 km² — indicative €71k
-Location: -56.0877, -124.3657 · http://www.gdacs.org/report.aspx?eventtype=EQ&amp;eventid=1581137</content>
+    <id>urn:terrasignal:GDACS_1001353_13</id>
+    <title>[COPERNICUS-READY] Tropical cyclone BERTRAND-27 — €176k tasking</title>
+    <updated>2026-12-04T08:05:09.000Z</updated>
+    <link href="https://dchichorro.github.io/terrasignal/radar.html#event=GDACS_1001353_13"/>
+    <category term="severe-storms"/>
+    <content type="text">Tropical cyclone BERTRAND-27 — COPERNICUS-READY
+severe-storms · opened 2026-12-03
+Demand 45.8/100 · tasking gap 28 · serviceable from free data 18
+Free supply: Sentinel-2 no pass · Sentinel-1 last pass 0.3 d ago (no Sentinel-2 pass in the event window)
+Recommended: VHR damage assessment (30–50 cm tasking + grading) over ~5,027 km² — indicative €176k
+Location: -4.9900, 85.9500 · http://www.gdacs.org/report.aspx?eventtype=TC&amp;eventid=1001353</content>
   </entry>
   <entry>
     <id>urn:terrasignal:USGS_us6000ucly</id>
@@ -52,10 +39,36 @@ Location: -56.0877, -124.3657 · http://www.gdacs.org/report.aspx?eventtype=EQ&a
     <category term="earthquake"/>
     <content type="text">Earthquake M5.9, Yanglong, China — COPERNICUS-READY
 238 km SW of Yanglong, China · earthquake · opened 2026-11-21
-Demand 54.4/100 · tasking gap 39 · serviceable from free data 16
-Free supply: Sentinel-2 last pass 1.9 d ago, 1.4% cloud · Sentinel-1 last pass 1.9 d ago
+Demand 53.7/100 · tasking gap 39 · serviceable from free data 15
+Free supply: Sentinel-2 last pass 2.3 d ago, 1.4% cloud · Sentinel-1 last pass 2.3 d ago
 Recommended: VHR damage assessment (30–50 cm tasking + grading) over ~2,827 km² — indicative €99k
 Location: 37.1958, 96.6398 · https://earthquake.usgs.gov/earthquakes/eventpage/us6000ucly</content>
+  </entry>
+  <entry>
+    <id>urn:terrasignal:GDACS_1581137_1750850</id>
+    <title>[TASKING GAP] Earthquake, Southern East Pacific Rise — €71k tasking</title>
+    <updated>2026-12-05T06:10:20.000Z</updated>
+    <link href="https://dchichorro.github.io/terrasignal/radar.html#event=GDACS_1581137_1750850"/>
+    <category term="earthquake"/>
+    <content type="text">Earthquake, Southern East Pacific Rise — TASKING GAP
+Southern East Pacific Rise · earthquake · opened 2026-12-05
+Demand 54.3/100 · tasking gap 54 · serviceable from free data 0
+Free supply: Sentinel-2 no pass (no Sentinel-2 pass in the event window)
+Recommended: VHR optical tasking (30–50 cm) over ~2,827 km² — indicative €71k
+Location: -56.0877, -124.3657 · http://www.gdacs.org/report.aspx?eventtype=EQ&amp;eventid=1581137</content>
+  </entry>
+  <entry>
+    <id>urn:terrasignal:GDACS_1581057_1750846</id>
+    <title>[TASKING GAP] Earthquake, Fiji Islands Region — €71k tasking</title>
+    <updated>2026-12-04T22:35:26.000Z</updated>
+    <link href="https://dchichorro.github.io/terrasignal/radar.html#event=GDACS_1581057_1750846"/>
+    <category term="earthquake"/>
+    <content type="text">Earthquake, Fiji Islands Region — TASKING GAP
+Fiji Islands Region · earthquake · opened 2026-12-04
+Demand 53.8/100 · tasking gap 54 · serviceable from free data 0
+Free supply: Sentinel-2 no pass (no Sentinel-2 pass in the event window)
+Recommended: VHR optical tasking (30–50 cm) over ~2,827 km² — indicative €71k
+Location: -21.8333, -179.6413 · http://www.gdacs.org/report.aspx?eventtype=EQ&amp;eventid=1581057</content>
   </entry>
   <entry>
     <id>urn:terrasignal:USGS_aka2026xuzgkh</id>
@@ -65,8 +78,8 @@ Location: 37.1958, 96.6398 · https://earthquake.usgs.gov/earthquakes/eventpage/
     <category term="earthquake"/>
     <content type="text">Earthquake M5.2, Nanwalek, Alaska — COPERNICUS-READY
 33 km WSW of Nanwalek, Alaska · earthquake · opened 2026-12-02
-Demand 49/100 · tasking gap 35 · serviceable from free data 14
-Free supply: Sentinel-2 last pass 0.9 d ago, 43.2% cloud · Sentinel-1 last pass -0.1 d ago
+Demand 48.4/100 · tasking gap 34 · serviceable from free data 14
+Free supply: Sentinel-2 last pass 1.3 d ago, 43.2% cloud · Sentinel-1 last pass 0.3 d ago
 Recommended: VHR damage assessment (30–50 cm tasking + grading) over ~2,827 km² — indicative €99k
 Location: 59.2430, -152.4700 · https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xuzgkh</content>
   </entry>
@@ -78,7 +91,7 @@ Location: 59.2430, -152.4700 · https://earthquake.usgs.gov/earthquakes/eventpag
     <category term="earthquake"/>
     <content type="text">Earthquake, Southeast Of Easter Island — TASKING GAP
 Southeast Of Easter Island · earthquake · opened 2026-12-03
-Demand 46.1/100 · tasking gap 46 · serviceable from free data 0
+Demand 45.6/100 · tasking gap 46 · serviceable from free data 0
 Free supply: Sentinel-2 no pass (no Sentinel-2 pass in the event window)
 Recommended: VHR optical tasking (30–50 cm) over ~2,827 km² — indicative €71k
 Location: -35.7254, -102.7044 · http://www.gdacs.org/report.aspx?eventtype=EQ&amp;eventid=1580692</content>
@@ -91,22 +104,22 @@ Location: -35.7254, -102.7044 · http://www.gdacs.org/report.aspx?eventtype=EQ&a
     <category term="earthquake"/>
     <content type="text">Earthquake, Rat Islands, Aleutian Islands — TASKING GAP
 Rat Islands, Aleutian Islands · earthquake · opened 2026-11-30
-Demand 46/100 · tasking gap 46 · serviceable from free data 0
+Demand 45.4/100 · tasking gap 45 · serviceable from free data 0
 Free supply: Sentinel-2 no pass (no Sentinel-2 pass in the event window)
 Recommended: VHR optical tasking (30–50 cm) over ~2,827 km² — indicative €71k
 Location: 51.1625, 179.7645 · http://www.gdacs.org/report.aspx?eventtype=EQ&amp;eventid=1580729</content>
   </entry>
   <entry>
     <id>urn:terrasignal:USGS_aka2026xvdqji</id>
-    <title>[TASKING GAP] Earthquake M4.8, Point MacKenzie, Alaska — €71k tasking</title>
+    <title>[COPERNICUS-READY] Earthquake M4.8, Point MacKenzie, Alaska — €99k tasking</title>
     <updated>2026-12-03T05:17:33.820Z</updated>
     <link href="https://dchichorro.github.io/terrasignal/radar.html#event=USGS_aka2026xvdqji"/>
     <category term="earthquake"/>
-    <content type="text">Earthquake M4.8, Point MacKenzie, Alaska — TASKING GAP
+    <content type="text">Earthquake M4.8, Point MacKenzie, Alaska — COPERNICUS-READY
 9 km NW of Point MacKenzie, Alaska · earthquake · opened 2026-12-02
-Demand 44.1/100 · tasking gap 44 · serviceable from free data 0
-Free supply: Sentinel-2 no pass (no Sentinel-2 pass in the event window)
-Recommended: VHR optical tasking (30–50 cm) over ~2,827 km² — indicative €71k
+Demand 43.5/100 · tasking gap 32 · serviceable from free data 11
+Free supply: Sentinel-2 no pass · Sentinel-1 last pass 0.3 d ago (no Sentinel-2 pass in the event window)
+Recommended: VHR damage assessment (30–50 cm tasking + grading) over ~2,827 km² — indicative €99k
 Location: 61.4140, -150.1220 · https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xvdqji</content>
   </entry>
   <entry>
@@ -117,23 +130,10 @@ Location: 61.4140, -150.1220 · https://earthquake.usgs.gov/earthquakes/eventpag
     <category term="earthquake"/>
     <content type="text">Earthquake M6.8, Nueva Palestina, Mexico — COPERNICUS-READY
 4 km ESE of Nueva Palestina, Mexico · earthquake · opened 2026-11-30
-Demand 42.2/100 · tasking gap 30 · serviceable from free data 12
-Free supply: Sentinel-2 last pass 2.9 d ago, 74.7% cloud · Sentinel-1 last pass -0.1 d ago (free optical passes are cloud-covered)
+Demand 41.7/100 · tasking gap 30 · serviceable from free data 12
+Free supply: Sentinel-2 last pass 3.3 d ago, 74.7% cloud · Sentinel-1 last pass 0.3 d ago (free optical passes are cloud-covered)
 Recommended: VHR damage assessment (30–50 cm tasking + grading) over ~2,827 km² — indicative €99k
 Location: 16.4750, -93.5980 · https://earthquake.usgs.gov/earthquakes/eventpage/us6000uei4</content>
-  </entry>
-  <entry>
-    <id>urn:terrasignal:GDACS_1034225_6</id>
-    <title>[TASKING GAP] Forest fire, Australia — €18k tasking</title>
-    <updated>2026-12-04T04:03:26.000Z</updated>
-    <link href="https://dchichorro.github.io/terrasignal/radar.html#event=GDACS_1034225_6"/>
-    <category term="wildfires"/>
-    <content type="text">Forest fire, Australia — TASKING GAP
-Australia · wildfires · opened 2026-12-02
-Demand 44.4/100 · tasking gap 44 · serviceable from free data 0
-Free supply: Sentinel-2 no pass (no Sentinel-2 pass in the event window)
-Recommended: VHR optical tasking (30–50 cm) over ~707 km² — indicative €18k
-Location: -16.3998, 144.5234 · http://www.gdacs.org/report.aspx?eventtype=WF&amp;eventid=1034225</content>
   </entry>
   <entry>
     <id>urn:terrasignal:EONET_26661</id>
@@ -143,9 +143,35 @@ Location: -16.3998, 144.5234 · http://www.gdacs.org/report.aspx?eventtype=WF&am
     <category term="wildfires"/>
     <content type="text">Wildfire Little Ridge, Highland, Virginia — PARTIAL
 12 Miles SW from Monterey, VA · wildfires · opened 2026-11-20
-Demand 81.7/100 · tasking gap 43 · serviceable from free data 38
-Free supply: Sentinel-2 last pass 1.9 d ago, 98.5% cloud · Sentinel-1 last pass 3.9 d ago (free optical passes are cloud-covered)
+Demand 80.7/100 · tasking gap 44 · serviceable from free data 37
+Free supply: Sentinel-2 last pass 2.3 d ago, 98.5% cloud · Sentinel-1 last pass 4.3 d ago (free optical passes are cloud-covered)
 Recommended: VHR optical tasking (30–50 cm) over ~707 km² — indicative €18k
 Location: 38.3136, -79.7914 · https://irwin.doi.gov/observer/incidents/2026-VAVAF-260139</content>
+  </entry>
+  <entry>
+    <id>urn:terrasignal:GDACS_1034225_7</id>
+    <title>[TASKING GAP] Forest fire, Australia — €18k tasking</title>
+    <updated>2026-12-04T04:03:26.000Z</updated>
+    <link href="https://dchichorro.github.io/terrasignal/radar.html#event=GDACS_1034225_7"/>
+    <category term="wildfires"/>
+    <content type="text">Forest fire, Australia — TASKING GAP
+Australia · wildfires · opened 2026-12-02
+Demand 43.8/100 · tasking gap 44 · serviceable from free data 0
+Free supply: Sentinel-2 no pass (no Sentinel-2 pass in the event window)
+Recommended: VHR optical tasking (30–50 cm) over ~707 km² — indicative €18k
+Location: -16.4002, 144.5232 · http://www.gdacs.org/report.aspx?eventtype=WF&amp;eventid=1034225</content>
+  </entry>
+  <entry>
+    <id>urn:terrasignal:EONET_26866</id>
+    <title>[PARTIAL] Prescribed Fire CON Rock Creek 01 RX, Escambia, Alabama — €18k tasking</title>
+    <updated>2026-12-02T08:15:00Z</updated>
+    <link href="https://dchichorro.github.io/terrasignal/radar.html#event=EONET_26866"/>
+    <category term="wildfires"/>
+    <content type="text">Prescribed Fire CON Rock Creek 01 RX, Escambia, Alabama — PARTIAL
+wildfires · opened 2026-11-11
+Demand 57.8/100 · tasking gap 31 · serviceable from free data 27
+Free supply: Sentinel-2 last pass 1.3 d ago, 95.7% cloud · Sentinel-1 last pass 8.3 d ago (free optical passes are cloud-covered)
+Recommended: VHR optical tasking (30–50 cm) over ~707 km² — indicative €18k
+Location: 31.0263, -86.7537 · https://irwin.doi.gov/observer/incidents/2026-ALALF-000541</content>
   </entry>
 </feed>
