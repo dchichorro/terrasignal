@@ -2,21 +2,34 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>urn:terrasignal:leads:Global</id>
   <title>TerraSignal tasking leads — Global</title>
-  <updated>2026-12-13T06:00:00.000Z</updated>
+  <updated>2026-12-13T18:00:00.000Z</updated>
   <link rel="self" href="https://dchichorro.github.io/terrasignal/data/feed-global.xml"/>
   <author><name>TerraSignal</name></author>
   <entry>
-    <id>urn:terrasignal:GDACS_1001356_3</id>
+    <id>urn:terrasignal:GDACS_1001356_5</id>
     <title>[TASKING GAP] Tropical cyclone YANI-26, Cook Islands — €153k tasking</title>
     <updated>2026-12-11T20:21:00.000Z</updated>
-    <link href="https://dchichorro.github.io/terrasignal/radar.html#event=GDACS_1001356_3"/>
+    <link href="https://dchichorro.github.io/terrasignal/radar.html#event=GDACS_1001356_5"/>
     <category term="severe-storms"/>
     <content type="text">Tropical cyclone YANI-26, Cook Islands — TASKING GAP
 Cook Islands · severe-storms · opened 2026-12-11
-Demand 47.4/100 · tasking gap 47 · serviceable from free data 0
+Demand 46.3/100 · tasking gap 46 · serviceable from free data 0
 Free supply: Sentinel-2 no pass (no Sentinel-2 pass in the event window)
 Recommended: Commercial SAR tasking (sub-metre, all-weather) over ~5,027 km² — indicative €153k
-Location: -7.9000, -168.9000 · http://www.gdacs.org/report.aspx?eventtype=TC&amp;eventid=1001356</content>
+Location: -10.1000, -165.8000 · http://www.gdacs.org/report.aspx?eventtype=TC&amp;eventid=1001356</content>
+  </entry>
+  <entry>
+    <id>urn:terrasignal:USGS_us7000u61t</id>
+    <title>[TASKING GAP] Earthquake M5.4, Dingxi, China — €71k tasking</title>
+    <updated>2026-12-13T23:20:09.087Z</updated>
+    <link href="https://dchichorro.github.io/terrasignal/radar.html#event=USGS_us7000u61t"/>
+    <category term="earthquake"/>
+    <content type="text">Earthquake M5.4, Dingxi, China — TASKING GAP
+79 km ENE of Dingxi, China · earthquake · opened 2026-12-13
+Demand 87.7/100 · tasking gap 88 · serviceable from free data 0
+Free supply: Sentinel-2 no pass (no Sentinel-2 pass in the event window)
+Recommended: VHR optical tasking (30–50 cm) over ~2,827 km² — indicative €71k
+Location: 35.8989, 105.4051 · https://earthquake.usgs.gov/earthquakes/eventpage/us7000u61t</content>
   </entry>
   <entry>
     <id>urn:terrasignal:USGS_aka2026yltogv</id>
@@ -26,23 +39,10 @@ Location: -7.9000, -168.9000 · http://www.gdacs.org/report.aspx?eventtype=TC&am
     <category term="earthquake"/>
     <content type="text">Earthquake M5.2, Minto, Alaska — TASKING GAP
 8 km NNW of Minto, Alaska · earthquake · opened 2026-12-11
-Demand 46/100 · tasking gap 46 · serviceable from free data 0
+Demand 44.9/100 · tasking gap 45 · serviceable from free data 0
 Free supply: Sentinel-2 no pass (no Sentinel-2 pass in the event window)
 Recommended: VHR optical tasking (30–50 cm) over ~2,827 km² — indicative €71k
 Location: 65.2280, -149.4000 · https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yltogv</content>
-  </entry>
-  <entry>
-    <id>urn:terrasignal:GDACS_1581813_1751606</id>
-    <title>[TASKING GAP] Earthquake, Western Indian-Antarctic Ridge — €71k tasking</title>
-    <updated>2026-12-09T15:07:33.000Z</updated>
-    <link href="https://dchichorro.github.io/terrasignal/radar.html#event=GDACS_1581813_1751606"/>
-    <category term="earthquake"/>
-    <content type="text">Earthquake, Western Indian-Antarctic Ridge — TASKING GAP
-Western Indian-Antarctic Ridge · earthquake · opened 2026-12-09
-Demand 44/100 · tasking gap 44 · serviceable from free data 0
-Free supply: Sentinel-2 no pass (no Sentinel-2 pass in the event window)
-Recommended: VHR optical tasking (30–50 cm) over ~2,827 km² — indicative €71k
-Location: -48.8764, 123.7123 · http://www.gdacs.org/report.aspx?eventtype=EQ&amp;eventid=1581813</content>
   </entry>
   <entry>
     <id>urn:terrasignal:USGS_us6000ucly</id>
@@ -52,62 +52,49 @@ Location: -48.8764, 123.7123 · http://www.gdacs.org/report.aspx?eventtype=EQ&am
     <category term="earthquake"/>
     <content type="text">Earthquake M5.9, Yanglong, China — COPERNICUS-READY
 238 km SW of Yanglong, China · earthquake · opened 2026-11-21
-Demand 41.4/100 · tasking gap 29 · serviceable from free data 12
-Free supply: Sentinel-2 last pass -0.2 d ago, 5.7% cloud · Sentinel-1 last pass 4.8 d ago
+Demand 40.5/100 · tasking gap 29 · serviceable from free data 12
+Free supply: Sentinel-2 last pass 0.5 d ago, 5.7% cloud · Sentinel-1 last pass 5.5 d ago
 Recommended: VHR damage assessment (30–50 cm tasking + grading) over ~2,827 km² — indicative €99k
 Location: 37.1958, 96.6398 · https://earthquake.usgs.gov/earthquakes/eventpage/us6000ucly</content>
   </entry>
   <entry>
-    <id>urn:terrasignal:EONET_26661</id>
-    <title>[PARTIAL] Wildfire Little Ridge, Highland, Virginia — €18k tasking</title>
-    <updated>2026-11-21T23:15:00Z</updated>
-    <link href="https://dchichorro.github.io/terrasignal/radar.html#event=EONET_26661"/>
-    <category term="wildfires"/>
-    <content type="text">Wildfire Little Ridge, Highland, Virginia — PARTIAL
-12 Miles SW from Monterey, VA · wildfires · opened 2026-11-20
-Demand 62.2/100 · tasking gap 34 · serviceable from free data 28
-Free supply: Sentinel-2 last pass 1.8 d ago, 98.5% cloud · Sentinel-1 last pass 6.8 d ago (free optical passes are cloud-covered)
-Recommended: VHR optical tasking (30–50 cm) over ~707 km² — indicative €18k
-Location: 38.3136, -79.7914 · https://irwin.doi.gov/observer/incidents/2026-VAVAF-260139</content>
-  </entry>
-  <entry>
-    <id>urn:terrasignal:GDACS_1034414_4</id>
+    <id>urn:terrasignal:GDACS_1034414_6</id>
     <title>[TASKING GAP] Forest fire, Australia — €18k tasking</title>
     <updated>2026-12-12T12:03:06.000Z</updated>
-    <link href="https://dchichorro.github.io/terrasignal/radar.html#event=GDACS_1034414_4"/>
+    <link href="https://dchichorro.github.io/terrasignal/radar.html#event=GDACS_1034414_6"/>
     <category term="wildfires"/>
     <content type="text">Forest fire, Australia — TASKING GAP
 Australia · wildfires · opened 2026-12-10
-Demand 44.6/100 · tasking gap 34 · serviceable from free data 11
-Free supply: Sentinel-2 no pass · Sentinel-1 last pass 1.8 d ago (no Sentinel-2 pass in the event window)
+Demand 43.5/100 · tasking gap 34 · serviceable from free data 10
+Free supply: Sentinel-2 no pass · Sentinel-1 last pass 2.5 d ago (no Sentinel-2 pass in the event window)
 Recommended: VHR optical tasking (30–50 cm) over ~707 km² — indicative €18k
-Location: -21.4486, 116.4486 · http://www.gdacs.org/report.aspx?eventtype=WF&amp;eventid=1034414</content>
+Location: -21.4520, 116.4482 · http://www.gdacs.org/report.aspx?eventtype=WF&amp;eventid=1034414</content>
   </entry>
   <entry>
-    <id>urn:terrasignal:EONET_26665</id>
-    <title>[PARTIAL] Prescribed Fire RX D7 Second Skinny Landings, Mineral, Montana — €18k tasking</title>
-    <updated>2026-11-16T09:41:00Z</updated>
-    <link href="https://dchichorro.github.io/terrasignal/radar.html#event=EONET_26665"/>
+    <id>urn:terrasignal:EONET_27009</id>
+    <title>[PARTIAL] Prescribed Fire RED - Left Fork RX, Leslie, Kentucky — €18k tasking</title>
+    <updated>2026-12-02T16:21:00Z</updated>
+    <link href="https://dchichorro.github.io/terrasignal/radar.html#event=EONET_27009"/>
     <category term="wildfires"/>
-    <content type="text">Prescribed Fire RX D7 Second Skinny Landings, Mineral, Montana — PARTIAL
-wildfires · opened 2026-11-16
-Demand 52.8/100 · tasking gap 29 · serviceable from free data 24
-Free supply: Sentinel-2 last pass 1.8 d ago, 90.2% cloud · Sentinel-1 last pass 8.8 d ago (free optical passes are cloud-covered)
+    <content type="text">Prescribed Fire RED - Left Fork RX, Leslie, Kentucky — PARTIAL
+wildfires · opened 2026-11-18
+Demand 58.8/100 · tasking gap 31 · serviceable from free data 27
+Free supply: Sentinel-2 last pass 2.5 d ago, 100% cloud · Sentinel-1 last pass 2.5 d ago (free optical passes are cloud-covered)
 Recommended: VHR optical tasking (30–50 cm) over ~707 km² — indicative €18k
-Location: 47.1227, -114.7520 · https://irwin.doi.gov/observer/incidents/2026-MTLNF-260581</content>
+Location: 37.0913, -83.5055 · https://irwin.doi.gov/observer/incidents/2026-KYDBF-260340</content>
   </entry>
   <entry>
-    <id>urn:terrasignal:EONET_26791</id>
-    <title>[PARTIAL] Wildfire Dugger, Cleburne, Alabama — €18k tasking</title>
-    <updated>2026-11-25T10:43:00Z</updated>
-    <link href="https://dchichorro.github.io/terrasignal/radar.html#event=EONET_26791"/>
+    <id>urn:terrasignal:EONET_26465</id>
+    <title>[PARTIAL] Wildfire Range 47, Forrest, Mississippi — €18k tasking</title>
+    <updated>2026-11-13T15:18:00Z</updated>
+    <link href="https://dchichorro.github.io/terrasignal/radar.html#event=EONET_26465"/>
     <category term="wildfires"/>
-    <content type="text">Wildfire Dugger, Cleburne, Alabama — PARTIAL
-5 Miles SE from Piedmont, AL · wildfires · opened 2026-11-09
-Demand 41.9/100 · tasking gap 25 · serviceable from free data 17
-Free supply: Sentinel-2 last pass 3.8 d ago, 75% cloud · Sentinel-1 last pass 8.8 d ago (free optical passes are cloud-covered)
+    <content type="text">Wildfire Range 47, Forrest, Mississippi — PARTIAL
+16 Miles SE from Hattiesburg, MS · wildfires · opened 2026-11-11
+Demand 46/100 · tasking gap 25 · serviceable from free data 21
+Free supply: Sentinel-2 last pass 1.5 d ago, 84.7% cloud · Sentinel-1 last pass 17.5 d ago (free optical passes are cloud-covered)
 Recommended: VHR optical tasking (30–50 cm) over ~707 km² — indicative €18k
-Location: 33.8771, -85.5677 · https://irwin.doi.gov/observer/incidents/2026-ALALF-000537</content>
+Location: 31.0998, -89.1593 · https://irwin.doi.gov/observer/incidents/2026-MSMNF-000723</content>
   </entry>
   <entry>
     <id>urn:terrasignal:EONET_26866</id>
@@ -117,9 +104,35 @@ Location: 33.8771, -85.5677 · https://irwin.doi.gov/observer/incidents/2026-ALA
     <category term="wildfires"/>
     <content type="text">Prescribed Fire CON Rock Creek 01 RX, Escambia, Alabama — PARTIAL
 wildfires · opened 2026-11-11
-Demand 44.6/100 · tasking gap 24 · serviceable from free data 20
-Free supply: Sentinel-2 last pass 0.8 d ago, 98.4% cloud · Sentinel-1 last pass 15.8 d ago (free optical passes are cloud-covered)
+Demand 43.5/100 · tasking gap 25 · serviceable from free data 18
+Free supply: Sentinel-2 last pass 1.5 d ago, 98.4% cloud · Sentinel-1 last pass 16.5 d ago (free optical passes are cloud-covered)
 Recommended: VHR optical tasking (30–50 cm) over ~707 km² — indicative €18k
 Location: 31.0263, -86.7537 · https://irwin.doi.gov/observer/incidents/2026-ALALF-000541</content>
+  </entry>
+  <entry>
+    <id>urn:terrasignal:EONET_27005</id>
+    <title>[PARTIAL] Prescribed Fire SL RX - CEDAR SMACKOUT, Pend Oreille, Washington — €18k tasking</title>
+    <updated>2026-12-08T12:38:00Z</updated>
+    <link href="https://dchichorro.github.io/terrasignal/radar.html#event=EONET_27005"/>
+    <category term="wildfires"/>
+    <content type="text">Prescribed Fire SL RX - CEDAR SMACKOUT, Pend Oreille, Washington — PARTIAL
+wildfires · opened 2026-11-09
+Demand 41.7/100 · tasking gap 25 · serviceable from free data 16
+Free supply: Sentinel-2 last pass 2.5 d ago, 98.6% cloud · Sentinel-1 last pass 11.5 d ago (free optical passes are cloud-covered)
+Recommended: VHR optical tasking (30–50 cm) over ~707 km² — indicative €18k
+Location: 48.8081, -117.5312 · https://irwin.doi.gov/observer/incidents/2026-WACOF-001077</content>
+  </entry>
+  <entry>
+    <id>urn:terrasignal:EONET_26791</id>
+    <title>[PARTIAL] Wildfire Dugger, Cleburne, Alabama — €18k tasking</title>
+    <updated>2026-11-25T10:43:00Z</updated>
+    <link href="https://dchichorro.github.io/terrasignal/radar.html#event=EONET_26791"/>
+    <category term="wildfires"/>
+    <content type="text">Wildfire Dugger, Cleburne, Alabama — PARTIAL
+5 Miles SE from Piedmont, AL · wildfires · opened 2026-11-09
+Demand 40.9/100 · tasking gap 25 · serviceable from free data 16
+Free supply: Sentinel-2 last pass 4.5 d ago, 75% cloud · Sentinel-1 last pass 9.5 d ago (free optical passes are cloud-covered)
+Recommended: VHR optical tasking (30–50 cm) over ~707 km² — indicative €18k
+Location: 33.8771, -85.5677 · https://irwin.doi.gov/observer/incidents/2026-ALALF-000537</content>
   </entry>
 </feed>
