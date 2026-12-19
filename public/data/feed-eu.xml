@@ -5,5 +5,17 @@
   <updated>2026-12-19T18:00:00.000Z</updated>
   <link rel="self" href="https://dchichorro.github.io/terrasignal/data/feed-eu.xml"/>
   <author><name>TerraSignal</name></author>
-
+  <entry>
+    <id>urn:terrasignal:GDACS_1583419_1753424</id>
+    <title>[TASKING GAP] Earthquake, Turkey — €71k tasking</title>
+    <updated>2026-12-19T21:57:25.000Z</updated>
+    <link href="https://dchichorro.github.io/terrasignal/radar.html#event=GDACS_1583419_1753424"/>
+    <category term="earthquake"/>
+    <content type="text">Earthquake, Turkey — TASKING GAP
+Turkey · earthquake · opened 2026-12-19
+Demand 88.2/100 · tasking gap 88 · serviceable from free data 0
+Free supply: Sentinel-2 no pass (no Sentinel-2 pass in the event window)
+Recommended: VHR optical tasking (30–50 cm) over ~2,827 km² — indicative €71k
+Location: 38.9100, 43.7259 · http://www.gdacs.org/report.aspx?eventtype=EQ&amp;eventid=1583419</content>
+  </entry>
 </feed>
