@@ -2,9 +2,22 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>urn:terrasignal:leads:Global</id>
   <title>TerraSignal tasking leads — Global</title>
-  <updated>2026-12-19T12:00:00.000Z</updated>
+  <updated>2026-12-19T18:00:00.000Z</updated>
   <link rel="self" href="https://dchichorro.github.io/terrasignal/data/feed-global.xml"/>
   <author><name>TerraSignal</name></author>
+  <entry>
+    <id>urn:terrasignal:USGS_us7000u727</id>
+    <title>[TASKING GAP] Earthquake M7.1, Hokkaido, Japan — €71k tasking</title>
+    <updated>2026-12-19T15:39:51.008Z</updated>
+    <link href="https://dchichorro.github.io/terrasignal/radar.html#event=USGS_us7000u727"/>
+    <category term="earthquake"/>
+    <content type="text">Earthquake M7.1, Hokkaido, Japan — TASKING GAP
+East of Hokkaido, Japan · earthquake · opened 2026-12-18
+Demand 85.2/100 · tasking gap 85 · serviceable from free data 0
+Free supply: Sentinel-2 no pass (no Sentinel-2 pass in the event window)
+Recommended: VHR optical tasking (30–50 cm) over ~2,827 km² — indicative €71k
+Location: 44.0264, 147.6085 · https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727</content>
+  </entry>
   <entry>
     <id>urn:terrasignal:USGS_us7000u61t</id>
     <title>[COPERNICUS-READY] Earthquake M5.4, Dingxi, China — €99k tasking</title>
@@ -13,113 +26,204 @@
     <category term="earthquake"/>
     <content type="text">Earthquake M5.4, Dingxi, China — COPERNICUS-READY
 74 km ENE of Dingxi, China · earthquake · opened 2026-12-13
-Demand 72.1/100 · tasking gap 51 · serviceable from free data 21
-Free supply: Sentinel-2 last pass 0.2 d ago, 76.8% cloud · Sentinel-1 last pass 0.2 d ago (free optical passes are cloud-covered)
+Demand 71.7/100 · tasking gap 51 · serviceable from free data 21
+Free supply: Sentinel-2 last pass 0.3 d ago, 76.8% cloud · Sentinel-1 last pass 0.3 d ago (free optical passes are cloud-covered)
 Recommended: VHR damage assessment (30–50 cm tasking + grading) over ~2,827 km² — indicative €99k
 Location: 35.8440, 105.3700 · https://earthquake.usgs.gov/earthquakes/eventpage/us7000u61t</content>
   </entry>
   <entry>
-    <id>urn:terrasignal:GDACS_1583198_1753171</id>
-    <title>[TASKING GAP] Earthquake, Russia — €71k tasking</title>
-    <updated>2026-12-18T13:07:07.000Z</updated>
-    <link href="https://dchichorro.github.io/terrasignal/radar.html#event=GDACS_1583198_1753171"/>
+    <id>urn:terrasignal:USGS_aka2026yltogv</id>
+    <title>[TASKING GAP] Earthquake M5.2, Minto, Alaska — €71k tasking</title>
+    <updated>2026-12-19T05:10:53.255Z</updated>
+    <link href="https://dchichorro.github.io/terrasignal/radar.html#event=USGS_aka2026yltogv"/>
     <category term="earthquake"/>
-    <content type="text">Earthquake, Russia — TASKING GAP
-Russia · earthquake · opened 2026-12-18
-Demand 53.6/100 · tasking gap 54 · serviceable from free data 0
+    <content type="text">Earthquake M5.2, Minto, Alaska — TASKING GAP
+8 km NNW of Minto, Alaska · earthquake · opened 2026-12-11
+Demand 36.7/100 · tasking gap 37 · serviceable from free data 0
 Free supply: Sentinel-2 no pass (no Sentinel-2 pass in the event window)
 Recommended: VHR optical tasking (30–50 cm) over ~2,827 km² — indicative €71k
-Location: 44.0264, 147.6085 · http://www.gdacs.org/report.aspx?eventtype=EQ&amp;eventid=1583198</content>
+Location: 65.2280, -149.4000 · https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yltogv</content>
   </entry>
   <entry>
-    <id>urn:terrasignal:GDACS_1583318_1753309</id>
-    <title>[TASKING GAP] Earthquake, Indonesia — €71k tasking</title>
-    <updated>2026-12-19T06:19:00.000Z</updated>
-    <link href="https://dchichorro.github.io/terrasignal/radar.html#event=GDACS_1583318_1753309"/>
+    <id>urn:terrasignal:USGS_us6000ucly</id>
+    <title>[COPERNICUS-READY] Earthquake M5.7, Yanglong, China — €99k tasking</title>
+    <updated>2026-12-16T07:31:02.012Z</updated>
+    <link href="https://dchichorro.github.io/terrasignal/radar.html#event=USGS_us6000ucly"/>
     <category term="earthquake"/>
-    <content type="text">Earthquake, Indonesia — TASKING GAP
-Indonesia · earthquake · opened 2026-12-19
-Demand 49.3/100 · tasking gap 49 · serviceable from free data 0
-Free supply: Sentinel-2 no pass (no Sentinel-2 pass in the event window)
-Recommended: VHR optical tasking (30–50 cm) over ~2,827 km² — indicative €71k
-Location: -5.0590, 130.4188 · http://www.gdacs.org/report.aspx?eventtype=EQ&amp;eventid=1583318</content>
-  </entry>
-  <entry>
-    <id>urn:terrasignal:GDACS_1583313_1753303</id>
-    <title>[TASKING GAP] Earthquake, Guatemala — €71k tasking</title>
-    <updated>2026-12-19T05:16:58.000Z</updated>
-    <link href="https://dchichorro.github.io/terrasignal/radar.html#event=GDACS_1583313_1753303"/>
-    <category term="earthquake"/>
-    <content type="text">Earthquake, Guatemala — TASKING GAP
-Guatemala · earthquake · opened 2026-12-19
-Demand 49.2/100 · tasking gap 49 · serviceable from free data 0
-Free supply: Sentinel-2 no pass (no Sentinel-2 pass in the event window)
-Recommended: VHR optical tasking (30–50 cm) over ~2,827 km² — indicative €71k
-Location: 13.7809, -91.9133 · http://www.gdacs.org/report.aspx?eventtype=EQ&amp;eventid=1583313</content>
-  </entry>
-  <entry>
-    <id>urn:terrasignal:GDACS_1583272_1753256</id>
-    <title>[TASKING GAP] Earthquake, Mariana Islands — €71k tasking</title>
-    <updated>2026-12-18T22:44:32.000Z</updated>
-    <link href="https://dchichorro.github.io/terrasignal/radar.html#event=GDACS_1583272_1753256"/>
-    <category term="earthquake"/>
-    <content type="text">Earthquake, Mariana Islands — TASKING GAP
-Mariana Islands · earthquake · opened 2026-12-18
-Demand 48.8/100 · tasking gap 49 · serviceable from free data 0
-Free supply: Sentinel-2 no pass (no Sentinel-2 pass in the event window)
-Recommended: VHR optical tasking (30–50 cm) over ~2,827 km² — indicative €71k
-Location: 17.4092, 145.9585 · http://www.gdacs.org/report.aspx?eventtype=EQ&amp;eventid=1583272</content>
-  </entry>
-  <entry>
-    <id>urn:terrasignal:GDACS_1583247_1753374</id>
-    <title>[TASKING GAP] Earthquake, Central Mid-Atlantic Ridge — €71k tasking</title>
-    <updated>2026-12-18T20:04:55.000Z</updated>
-    <link href="https://dchichorro.github.io/terrasignal/radar.html#event=GDACS_1583247_1753374"/>
-    <category term="earthquake"/>
-    <content type="text">Earthquake, Central Mid-Atlantic Ridge — TASKING GAP
-Central Mid-Atlantic Ridge · earthquake · opened 2026-12-18
-Demand 48.6/100 · tasking gap 49 · serviceable from free data 0
-Free supply: Sentinel-2 no pass (no Sentinel-2 pass in the event window)
-Recommended: VHR optical tasking (30–50 cm) over ~2,827 km² — indicative €71k
-Location: 0.7752, -26.5406 · http://www.gdacs.org/report.aspx?eventtype=EQ&amp;eventid=1583247</content>
-  </entry>
-  <entry>
-    <id>urn:terrasignal:GDACS_1583169_1753138</id>
-    <title>[TASKING GAP] Earthquake, Indonesia — €71k tasking</title>
-    <updated>2026-12-18T07:26:33.000Z</updated>
-    <link href="https://dchichorro.github.io/terrasignal/radar.html#event=GDACS_1583169_1753138"/>
-    <category term="earthquake"/>
-    <content type="text">Earthquake, Indonesia — TASKING GAP
-Indonesia · earthquake · opened 2026-12-18
-Demand 47.7/100 · tasking gap 48 · serviceable from free data 0
-Free supply: Sentinel-2 no pass (no Sentinel-2 pass in the event window)
-Recommended: VHR optical tasking (30–50 cm) over ~2,827 km² — indicative €71k
-Location: -9.4871, 121.3981 · http://www.gdacs.org/report.aspx?eventtype=EQ&amp;eventid=1583169</content>
-  </entry>
-  <entry>
-    <id>urn:terrasignal:GDACS_1582816_1752742</id>
-    <title>[COPERNICUS-READY] Earthquake, Bonin Islands, Japan Region — €99k tasking</title>
-    <updated>2026-12-16T01:12:49.000Z</updated>
-    <link href="https://dchichorro.github.io/terrasignal/radar.html#event=GDACS_1582816_1752742"/>
-    <category term="earthquake"/>
-    <content type="text">Earthquake, Bonin Islands, Japan Region — COPERNICUS-READY
-Bonin Islands, Japan Region · earthquake · opened 2026-12-16
-Demand 44.1/100 · tasking gap 34 · serviceable from free data 11
-Free supply: Sentinel-2 last pass 0.2 d ago, 54.4% cloud
+    <content type="text">Earthquake M5.7, Yanglong, China — COPERNICUS-READY
+239 km SW of Yanglong, China · earthquake · opened 2026-11-21
+Demand 33/100 · tasking gap 24 · serviceable from free data 9
+Free supply: Sentinel-2 last pass 1.3 d ago, 12.1% cloud · Sentinel-1 last pass 4.3 d ago
 Recommended: VHR damage assessment (30–50 cm tasking + grading) over ~2,827 km² — indicative €99k
-Location: 27.4429, 138.9595 · http://www.gdacs.org/report.aspx?eventtype=EQ&amp;eventid=1582816</content>
+Location: 37.2013, 96.6192 · https://earthquake.usgs.gov/earthquakes/eventpage/us6000ucly</content>
   </entry>
   <entry>
-    <id>urn:terrasignal:EONET_27009</id>
-    <title>[PARTIAL] Prescribed Fire RED - Left Fork RX, Leslie, Kentucky — €18k tasking</title>
-    <updated>2026-12-02T16:21:00Z</updated>
-    <link href="https://dchichorro.github.io/terrasignal/radar.html#event=EONET_27009"/>
-    <category term="wildfires"/>
-    <content type="text">Prescribed Fire RED - Left Fork RX, Leslie, Kentucky — PARTIAL
-wildfires · opened 2026-11-18
-Demand 48.3/100 · tasking gap 30 · serviceable from free data 18
-Free supply: Sentinel-2 last pass 3.2 d ago, 99.9% cloud · Sentinel-1 last pass 8.2 d ago (free optical passes are cloud-covered)
-Recommended: VHR optical tasking (30–50 cm) over ~707 km² — indicative €18k
-Location: 37.0913, -83.5055 · https://irwin.doi.gov/observer/incidents/2026-KYDBF-260340</content>
+    <id>urn:terrasignal:USGS_aka2026xuzgkh</id>
+    <title>[COPERNICUS-READY] Earthquake M5.2, Nanwalek, Alaska — €99k tasking</title>
+    <updated>2026-12-19T06:33:55.040Z</updated>
+    <link href="https://dchichorro.github.io/terrasignal/radar.html#event=USGS_aka2026xuzgkh"/>
+    <category term="earthquake"/>
+    <content type="text">Earthquake M5.2, Nanwalek, Alaska — COPERNICUS-READY
+33 km WSW of Nanwalek, Alaska · earthquake · opened 2026-12-02
+Demand 29.8/100 · tasking gap 23 · serviceable from free data 7
+Free supply: Sentinel-2 last pass 15.3 d ago, 43.2% cloud · Sentinel-1 last pass 2.3 d ago (latest free optical pass is stale)
+Recommended: VHR damage assessment (30–50 cm tasking + grading) over ~2,827 km² — indicative €99k
+Location: 59.2430, -152.4700 · https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xuzgkh</content>
+  </entry>
+  <entry>
+    <id>urn:terrasignal:USGS_us6000ufvn</id>
+    <title>[TASKING GAP] Earthquake M6.0, southern East Pacific Rise — €71k tasking</title>
+    <updated>2026-12-13T09:18:42.752Z</updated>
+    <link href="https://dchichorro.github.io/terrasignal/radar.html#event=USGS_us6000ufvn"/>
+    <category term="earthquake"/>
+    <content type="text">Earthquake M6.0, southern East Pacific Rise — TASKING GAP
+southern East Pacific Rise · earthquake · opened 2026-12-05
+Demand 30/100 · tasking gap 30 · serviceable from free data 0
+Free supply: Sentinel-2 no pass (no Sentinel-2 pass in the event window)
+Recommended: VHR optical tasking (30–50 cm) over ~2,827 km² — indicative €71k
+Location: -55.9469, -124.0440 · https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufvn</content>
+  </entry>
+  <entry>
+    <id>urn:terrasignal:USGS_us6000ufsm</id>
+    <title>[TASKING GAP] Earthquake M6.4, Fiji region — €71k tasking</title>
+    <updated>2026-12-19T05:49:22.613Z</updated>
+    <link href="https://dchichorro.github.io/terrasignal/radar.html#event=USGS_us6000ufsm"/>
+    <category term="earthquake"/>
+    <content type="text">Earthquake M6.4, Fiji region — TASKING GAP
+Fiji region · earthquake · opened 2026-12-04
+Demand 29.8/100 · tasking gap 30 · serviceable from free data 0
+Free supply: Sentinel-2 no pass (no Sentinel-2 pass in the event window)
+Recommended: VHR optical tasking (30–50 cm) over ~2,827 km² — indicative €71k
+Location: -21.8770, -179.6487 · https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufsm</content>
+  </entry>
+  <entry>
+    <id>urn:terrasignal:USGS_aka2026xvdqji</id>
+    <title>[COPERNICUS-READY] Earthquake M4.8, Point MacKenzie, Alaska — €99k tasking</title>
+    <updated>2026-12-06T06:08:48.653Z</updated>
+    <link href="https://dchichorro.github.io/terrasignal/radar.html#event=USGS_aka2026xvdqji"/>
+    <category term="earthquake"/>
+    <content type="text">Earthquake M4.8, Point MacKenzie, Alaska — COPERNICUS-READY
+9 km NW of Point MacKenzie, Alaska · earthquake · opened 2026-12-02
+Demand 26.8/100 · tasking gap 21 · serviceable from free data 6
+Free supply: Sentinel-2 no pass · Sentinel-1 last pass 2.3 d ago (no Sentinel-2 pass in the event window)
+Recommended: VHR damage assessment (30–50 cm tasking + grading) over ~2,827 km² — indicative €99k
+Location: 61.4140, -150.1220 · https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xvdqji</content>
+  </entry>
+  <entry>
+    <id>urn:terrasignal:USGS_us6000uei4</id>
+    <title>[COPERNICUS-READY] Earthquake M6.8, Nueva Palestina, Mexico — €99k tasking</title>
+    <updated>2026-12-10T22:56:45.386Z</updated>
+    <link href="https://dchichorro.github.io/terrasignal/radar.html#event=USGS_us6000uei4"/>
+    <category term="earthquake"/>
+    <content type="text">Earthquake M6.8, Nueva Palestina, Mexico — COPERNICUS-READY
+3 km S of Nueva Palestina, Mexico · earthquake · opened 2026-11-30
+Demand 25.7/100 · tasking gap 19 · serviceable from free data 7
+Free supply: Sentinel-2 last pass 2.3 d ago, 53.7% cloud · Sentinel-1 last pass 2.3 d ago
+Recommended: VHR damage assessment (30–50 cm tasking + grading) over ~2,827 km² — indicative €99k
+Location: 16.4652, -93.6344 · https://earthquake.usgs.gov/earthquakes/eventpage/us6000uei4</content>
+  </entry>
+  <entry>
+    <id>urn:terrasignal:USGS_us6000uee7</id>
+    <title>[PARTIAL] Earthquake M6.0, Attu Station, Alaska — €87k tasking</title>
+    <updated>2026-12-01T03:19:34.794Z</updated>
+    <link href="https://dchichorro.github.io/terrasignal/radar.html#event=USGS_us6000uee7"/>
+    <category term="earthquake"/>
+    <content type="text">Earthquake M6.0, Attu Station, Alaska — PARTIAL
+287 km ESE of Attu Station, Alaska · earthquake · opened 2026-11-30
+Demand 25.1/100 · tasking gap 21 · serviceable from free data 4
+Free supply: Sentinel-2 last pass 2.3 d ago, 90.3% cloud (free optical passes are cloud-covered)
+Recommended: Commercial SAR tasking (sub-metre, all-weather) over ~2,827 km² — indicative €87k
+Location: 51.9239, 177.1265 · https://earthquake.usgs.gov/earthquakes/eventpage/us6000uee7</content>
+  </entry>
+  <entry>
+    <id>urn:terrasignal:USGS_us6000ue3p</id>
+    <title>[COPERNICUS-READY] Earthquake M6.7, Yelizovo, Russia — €99k tasking</title>
+    <updated>2026-11-29T13:21:54.425Z</updated>
+    <link href="https://dchichorro.github.io/terrasignal/radar.html#event=USGS_us6000ue3p"/>
+    <category term="earthquake"/>
+    <content type="text">Earthquake M6.7, Yelizovo, Russia — COPERNICUS-READY
+62 km NNW of Yelizovo, Russia · earthquake · opened 2026-11-28
+Demand 23.9/100 · tasking gap 18 · serviceable from free data 6
+Free supply: Sentinel-2 last pass 2.3 d ago, 52.1% cloud · Sentinel-1 last pass 2.3 d ago
+Recommended: VHR damage assessment (30–50 cm tasking + grading) over ~2,827 km² — indicative €99k
+Location: 53.7048, 157.9928 · https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue3p</content>
+  </entry>
+  <entry>
+    <id>urn:terrasignal:USGS_ci41581512</id>
+    <title>[COPERNICUS-READY] Earthquake M4.5, Manhattan Beach, CA — €99k tasking</title>
+    <updated>2026-12-11T06:59:40.753Z</updated>
+    <link href="https://dchichorro.github.io/terrasignal/radar.html#event=USGS_ci41581512"/>
+    <category term="earthquake"/>
+    <content type="text">Earthquake M4.5, Manhattan Beach, CA — COPERNICUS-READY
+7 km WSW of Manhattan Beach, CA · earthquake · opened 2026-11-28
+Demand 23.7/100 · tasking gap 17 · serviceable from free data 7
+Free supply: Sentinel-2 last pass 1.3 d ago, 0.1% cloud · Sentinel-1 last pass 0.3 d ago
+Recommended: VHR damage assessment (30–50 cm tasking + grading) over ~2,827 km² — indicative €99k
+Location: 33.8520, -118.4703 · https://earthquake.usgs.gov/earthquakes/eventpage/ci41581512</content>
+  </entry>
+  <entry>
+    <id>urn:terrasignal:USGS_us6000ud6h</id>
+    <title>[TASKING GAP] Earthquake M6.4, Mauritius - Reunion region — €71k tasking</title>
+    <updated>2026-12-16T21:15:47.944Z</updated>
+    <link href="https://dchichorro.github.io/terrasignal/radar.html#event=USGS_us6000ud6h"/>
+    <category term="earthquake"/>
+    <content type="text">Earthquake M6.4, Mauritius - Reunion region — TASKING GAP
+Mauritius - Reunion region · earthquake · opened 2026-11-24
+Demand 20.7/100 · tasking gap 21 · serviceable from free data 0
+Free supply: Sentinel-2 no pass (no Sentinel-2 pass in the event window)
+Recommended: VHR optical tasking (30–50 cm) over ~2,827 km² — indicative €71k
+Location: -17.7384, 65.6899 · https://earthquake.usgs.gov/earthquakes/eventpage/us6000ud6h</content>
+  </entry>
+  <entry>
+    <id>urn:terrasignal:USGS_us6000ucvm</id>
+    <title>[TASKING GAP] Earthquake M6.5, Vanuatu region — €71k tasking</title>
+    <updated>2026-12-08T00:33:00.543Z</updated>
+    <link href="https://dchichorro.github.io/terrasignal/radar.html#event=USGS_us6000ucvm"/>
+    <category term="earthquake"/>
+    <content type="text">Earthquake M6.5, Vanuatu region — TASKING GAP
+Vanuatu region · earthquake · opened 2026-11-23
+Demand 19.8/100 · tasking gap 20 · serviceable from free data 0
+Free supply: Sentinel-2 no pass (no Sentinel-2 pass in the event window)
+Recommended: VHR optical tasking (30–50 cm) over ~2,827 km² — indicative €71k
+Location: -13.6656, 172.2494 · https://earthquake.usgs.gov/earthquakes/eventpage/us6000ucvm</content>
+  </entry>
+  <entry>
+    <id>urn:terrasignal:USGS_us6000ucij</id>
+    <title>[COPERNICUS-READY] Earthquake M6.8, Lospalos, Timor Leste — €99k tasking</title>
+    <updated>2026-12-17T17:47:21.468Z</updated>
+    <link href="https://dchichorro.github.io/terrasignal/radar.html#event=USGS_us6000ucij"/>
+    <category term="earthquake"/>
+    <content type="text">Earthquake M6.8, Lospalos, Timor Leste — COPERNICUS-READY
+102 km NE of Lospalos, Timor Leste · earthquake · opened 2026-11-21
+Demand 18.7/100 · tasking gap 14 · serviceable from free data 5
+Free supply: Sentinel-2 last pass 2.3 d ago, 25.7% cloud · Sentinel-1 last pass 3.3 d ago
+Recommended: VHR damage assessment (30–50 cm tasking + grading) over ~2,827 km² — indicative €99k
+Location: -7.7539, 127.5256 · https://earthquake.usgs.gov/earthquakes/eventpage/us6000ucij</content>
+  </entry>
+  <entry>
+    <id>urn:terrasignal:USGS_us6000ucfm</id>
+    <title>[COPERNICUS-READY] Earthquake M6.7, Carhuamayo, Peru — €99k tasking</title>
+    <updated>2026-12-14T00:19:08.984Z</updated>
+    <link href="https://dchichorro.github.io/terrasignal/radar.html#event=USGS_us6000ucfm"/>
+    <category term="earthquake"/>
+    <content type="text">Earthquake M6.7, Carhuamayo, Peru — COPERNICUS-READY
+13 km NE of Carhuamayo, Peru · earthquake · opened 2026-11-21
+Demand 18.4/100 · tasking gap 14 · serviceable from free data 4
+Free supply: Sentinel-2 last pass 4.3 d ago, 78.3% cloud · Sentinel-1 last pass 3.3 d ago (free optical passes are cloud-covered)
+Recommended: VHR damage assessment (30–50 cm tasking + grading) over ~2,827 km² — indicative €99k
+Location: -10.8370, -75.9419 · https://earthquake.usgs.gov/earthquakes/eventpage/us6000ucfm</content>
+  </entry>
+  <entry>
+    <id>urn:terrasignal:USGS_nc75468702</id>
+    <title>[COPERNICUS-READY] Earthquake M5.0, Pinnacles, CA — €99k tasking</title>
+    <updated>2026-12-18T06:59:19.111Z</updated>
+    <link href="https://dchichorro.github.io/terrasignal/radar.html#event=USGS_nc75468702"/>
+    <category term="earthquake"/>
+    <content type="text">Earthquake M5.0, Pinnacles, CA — COPERNICUS-READY
+10 km NW of Pinnacles, CA · earthquake · opened 2026-11-20
+Demand 17.7/100 · tasking gap 13 · serviceable from free data 5
+Free supply: Sentinel-2 last pass 3.3 d ago, 63.6% cloud · Sentinel-1 last pass 1.3 d ago (free optical passes are cloud-covered)
+Recommended: VHR damage assessment (30–50 cm tasking + grading) over ~2,827 km² — indicative €99k
+Location: 36.6072, -121.2083 · https://earthquake.usgs.gov/earthquakes/eventpage/nc75468702</content>
   </entry>
 </feed>
