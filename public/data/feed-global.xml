@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>urn:terrasignal:leads:Global</id>
   <title>TerraSignal tasking leads — Global</title>
-  <updated>2026-12-19T18:00:00.000Z</updated>
+  <updated>2026-12-20T00:00:00.000Z</updated>
   <link rel="self" href="https://dchichorro.github.io/terrasignal/data/feed-global.xml"/>
   <author><name>TerraSignal</name></author>
   <entry>
@@ -13,7 +13,7 @@
     <category term="earthquake"/>
     <content type="text">Earthquake, Turkey — TASKING GAP
 Turkey · earthquake · opened 2026-12-19
-Demand 88.2/100 · tasking gap 88 · serviceable from free data 0
+Demand 87.8/100 · tasking gap 88 · serviceable from free data 0
 Free supply: Sentinel-2 no pass (no Sentinel-2 pass in the event window)
 Recommended: VHR optical tasking (30–50 cm) over ~2,827 km² — indicative €71k
 Location: 38.9100, 43.7259 · http://www.gdacs.org/report.aspx?eventtype=EQ&amp;eventid=1583419</content>
@@ -26,8 +26,8 @@ Location: 38.9100, 43.7259 · http://www.gdacs.org/report.aspx?eventtype=EQ&amp;
     <category term="earthquake"/>
     <content type="text">Earthquake M5.4, Dingxi, China — COPERNICUS-READY
 74 km ENE of Dingxi, China · earthquake · opened 2026-12-13
-Demand 71.4/100 · tasking gap 51 · serviceable from free data 20
-Free supply: Sentinel-2 last pass 0.5 d ago, 76.8% cloud · Sentinel-1 last pass 0.5 d ago (free optical passes are cloud-covered)
+Demand 71.1/100 · tasking gap 51 · serviceable from free data 20
+Free supply: Sentinel-2 last pass 0.6 d ago, 76.8% cloud · Sentinel-1 last pass 0.6 d ago (free optical passes are cloud-covered)
 Recommended: VHR damage assessment (30–50 cm tasking + grading) over ~2,827 km² — indicative €99k
 Location: 35.8440, 105.3700 · https://earthquake.usgs.gov/earthquakes/eventpage/us7000u61t</content>
   </entry>
@@ -39,10 +39,23 @@ Location: 35.8440, 105.3700 · https://earthquake.usgs.gov/earthquakes/eventpage
     <category term="earthquake"/>
     <content type="text">Earthquake, Russia — TASKING GAP
 Russia · earthquake · opened 2026-12-18
-Demand 53/100 · tasking gap 53 · serviceable from free data 0
+Demand 52.8/100 · tasking gap 53 · serviceable from free data 0
 Free supply: Sentinel-2 no pass (no Sentinel-2 pass in the event window)
 Recommended: VHR optical tasking (30–50 cm) over ~2,827 km² — indicative €71k
 Location: 44.0264, 147.6085 · http://www.gdacs.org/report.aspx?eventtype=EQ&amp;eventid=1583198</content>
+  </entry>
+  <entry>
+    <id>urn:terrasignal:GDACS_1583448_1753454</id>
+    <title>[TASKING GAP] Earthquake, South Sandwich Islands Region — €71k tasking</title>
+    <updated>2026-12-20T01:17:39.000Z</updated>
+    <link href="https://dchichorro.github.io/terrasignal/radar.html#event=GDACS_1583448_1753454"/>
+    <category term="earthquake"/>
+    <content type="text">Earthquake, South Sandwich Islands Region — TASKING GAP
+South Sandwich Islands Region · earthquake · opened 2026-12-20
+Demand 49.9/100 · tasking gap 50 · serviceable from free data 0
+Free supply: Sentinel-2 no pass (no Sentinel-2 pass in the event window)
+Recommended: VHR optical tasking (30–50 cm) over ~2,827 km² — indicative €71k
+Location: -60.9289, -23.2279 · http://www.gdacs.org/report.aspx?eventtype=EQ&amp;eventid=1583448</content>
   </entry>
   <entry>
     <id>urn:terrasignal:GDACS_1583318_1753309</id>
@@ -52,7 +65,7 @@ Location: 44.0264, 147.6085 · http://www.gdacs.org/report.aspx?eventtype=EQ&amp
     <category term="earthquake"/>
     <content type="text">Earthquake, Indonesia — TASKING GAP
 Indonesia · earthquake · opened 2026-12-19
-Demand 48.8/100 · tasking gap 49 · serviceable from free data 0
+Demand 48.6/100 · tasking gap 49 · serviceable from free data 0
 Free supply: Sentinel-2 no pass (no Sentinel-2 pass in the event window)
 Recommended: VHR optical tasking (30–50 cm) over ~2,827 km² — indicative €71k
 Location: -5.0590, 130.4188 · http://www.gdacs.org/report.aspx?eventtype=EQ&amp;eventid=1583318</content>
@@ -65,8 +78,8 @@ Location: -5.0590, 130.4188 · http://www.gdacs.org/report.aspx?eventtype=EQ&amp
     <category term="earthquake"/>
     <content type="text">Earthquake, Guatemala — COPERNICUS-READY
 Guatemala · earthquake · opened 2026-12-19
-Demand 48.7/100 · tasking gap 35 · serviceable from free data 14
-Free supply: Sentinel-2 last pass 0.5 d ago, 4.7% cloud
+Demand 48.5/100 · tasking gap 35 · serviceable from free data 14
+Free supply: Sentinel-2 last pass 0.6 d ago, 3.9% cloud
 Recommended: VHR damage assessment (30–50 cm tasking + grading) over ~2,827 km² — indicative €99k
 Location: 13.7809, -91.9133 · http://www.gdacs.org/report.aspx?eventtype=EQ&amp;eventid=1583313</content>
   </entry>
@@ -78,7 +91,7 @@ Location: 13.7809, -91.9133 · http://www.gdacs.org/report.aspx?eventtype=EQ&amp
     <category term="earthquake"/>
     <content type="text">Earthquake, Mariana Islands — TASKING GAP
 Mariana Islands · earthquake · opened 2026-12-18
-Demand 48.3/100 · tasking gap 48 · serviceable from free data 0
+Demand 48.1/100 · tasking gap 48 · serviceable from free data 0
 Free supply: Sentinel-2 no pass (no Sentinel-2 pass in the event window)
 Recommended: VHR optical tasking (30–50 cm) over ~2,827 km² — indicative €71k
 Location: 17.4092, 145.9585 · http://www.gdacs.org/report.aspx?eventtype=EQ&amp;eventid=1583272</content>
@@ -91,7 +104,7 @@ Location: 17.4092, 145.9585 · http://www.gdacs.org/report.aspx?eventtype=EQ&amp
     <category term="earthquake"/>
     <content type="text">Earthquake, Central Mid-Atlantic Ridge — TASKING GAP
 Central Mid-Atlantic Ridge · earthquake · opened 2026-12-18
-Demand 48.1/100 · tasking gap 48 · serviceable from free data 0
+Demand 47.9/100 · tasking gap 48 · serviceable from free data 0
 Free supply: Sentinel-2 no pass (no Sentinel-2 pass in the event window)
 Recommended: VHR optical tasking (30–50 cm) over ~2,827 km² — indicative €71k
 Location: 0.7752, -26.5406 · http://www.gdacs.org/report.aspx?eventtype=EQ&amp;eventid=1583247</content>
@@ -104,8 +117,8 @@ Location: 0.7752, -26.5406 · http://www.gdacs.org/report.aspx?eventtype=EQ&amp;
     <category term="earthquake"/>
     <content type="text">Earthquake, Bonin Islands, Japan Region — COPERNICUS-READY
 Bonin Islands, Japan Region · earthquake · opened 2026-12-16
-Demand 43.7/100 · tasking gap 34 · serviceable from free data 10
-Free supply: Sentinel-2 last pass 0.5 d ago, 54.4% cloud
+Demand 43.5/100 · tasking gap 34 · serviceable from free data 10
+Free supply: Sentinel-2 last pass 0.6 d ago, 54.4% cloud
 Recommended: VHR damage assessment (30–50 cm tasking + grading) over ~2,827 km² — indicative €99k
 Location: 27.4429, 138.9595 · http://www.gdacs.org/report.aspx?eventtype=EQ&amp;eventid=1582816</content>
   </entry>
@@ -117,7 +130,7 @@ Location: 27.4429, 138.9595 · http://www.gdacs.org/report.aspx?eventtype=EQ&amp
     <category term="earthquake"/>
     <content type="text">Earthquake, Indonesia — TASKING GAP
 Indonesia · earthquake · opened 2026-12-18
-Demand 47.2/100 · tasking gap 47 · serviceable from free data 0
+Demand 47/100 · tasking gap 47 · serviceable from free data 0
 Free supply: Sentinel-2 no pass (no Sentinel-2 pass in the event window)
 Recommended: VHR optical tasking (30–50 cm) over ~2,827 km² — indicative €71k
 Location: -9.4871, 121.3981 · http://www.gdacs.org/report.aspx?eventtype=EQ&amp;eventid=1583169</content>
@@ -130,8 +143,8 @@ Location: -9.4871, 121.3981 · http://www.gdacs.org/report.aspx?eventtype=EQ&amp
     <category term="wildfires"/>
     <content type="text">Prescribed Fire RX UPPER SHIRTS, Boise, Idaho — PARTIAL
 wildfires · opened 2026-12-07
-Demand 86.7/100 · tasking gap 45 · serviceable from free data 42
-Free supply: Sentinel-2 last pass 1.5 d ago, 99% cloud · Sentinel-1 last pass 4.5 d ago (free optical passes are cloud-covered)
+Demand 86.4/100 · tasking gap 45 · serviceable from free data 41
+Free supply: Sentinel-2 last pass 1.6 d ago, 99% cloud · Sentinel-1 last pass 4.6 d ago (free optical passes are cloud-covered)
 Recommended: VHR optical tasking (30–50 cm) over ~707 km² — indicative €18k
 Location: 44.1403, -116.1914 · https://irwin.doi.gov/observer/incidents/2026-IDSWS-001366</content>
   </entry>
