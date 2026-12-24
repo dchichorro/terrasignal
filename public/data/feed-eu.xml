@@ -2,21 +2,21 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>urn:terrasignal:leads:Europe</id>
   <title>TerraSignal tasking leads — Europe</title>
-  <updated>2026-12-23T18:00:00.000Z</updated>
+  <updated>2026-12-24T00:00:00.000Z</updated>
   <link rel="self" href="https://dchichorro.github.io/terrasignal/data/feed-eu.xml"/>
   <author><name>TerraSignal</name></author>
   <entry>
-    <id>urn:terrasignal:GDACS_1583419_1753424</id>
-    <title>[COPERNICUS-READY] Earthquake, Turkey — €99k tasking</title>
-    <updated>2026-12-19T21:57:25.000Z</updated>
-    <link href="https://dchichorro.github.io/terrasignal/radar.html#event=GDACS_1583419_1753424"/>
+    <id>urn:terrasignal:USGS_us7000u7bn</id>
+    <title>[COPERNICUS-READY] Earthquake M5.8, Erciş, Turkey — €99k tasking</title>
+    <updated>2026-12-23T18:14:21.731Z</updated>
+    <link href="https://dchichorro.github.io/terrasignal/radar.html#event=USGS_us7000u7bn"/>
     <category term="earthquake"/>
-    <content type="text">Earthquake, Turkey — COPERNICUS-READY
-Turkey · earthquake · opened 2026-12-19
-Demand 77/100 · tasking gap 55 · serviceable from free data 22
-Free supply: Sentinel-2 last pass 0.4 d ago, 0.9% cloud
+    <content type="text">Earthquake M5.8, Erciş, Turkey — COPERNICUS-READY
+34 km ESE of Erciş, Turkey · earthquake · opened 2026-12-19
+Demand 76.5/100 · tasking gap 55 · serviceable from free data 22
+Free supply: Sentinel-2 last pass 0.6 d ago, 0.9% cloud
 Recommended: VHR damage assessment (30–50 cm tasking + grading) over ~2,827 km² — indicative €99k
-Location: 38.9100, 43.7259 · http://www.gdacs.org/report.aspx?eventtype=EQ&amp;eventid=1583419</content>
+Location: 38.9100, 43.7259 · https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7bn</content>
   </entry>
   <entry>
     <id>urn:terrasignal:CEMS_EMSR937</id>
@@ -26,8 +26,8 @@ Location: 38.9100, 43.7259 · http://www.gdacs.org/report.aspx?eventtype=EQ&amp;
     <category term="manual-events"/>
     <content type="text">Mass Movement in Manteigas, Portugal — PARTIAL
 Portugal · manual-events · opened 2026-11-20 · Copernicus EMS EMSR937 active
-Demand 29.1/100 · tasking gap 18 · serviceable from free data 11
-Free supply: Sentinel-2 last pass 4.4 d ago, 53.9% cloud · Sentinel-1 last pass 5.4 d ago
+Demand 28.9/100 · tasking gap 18 · serviceable from free data 11
+Free supply: Sentinel-2 last pass 4.6 d ago, 53.9% cloud · Sentinel-1 last pass 5.6 d ago
 Recommended: VHR optical tasking (30–50 cm) over ~314 km² — indicative €8k
 Location: 40.4072, -7.5448 · https://mapping.emergency.copernicus.eu/activations/EMSR937/</content>
   </entry>
