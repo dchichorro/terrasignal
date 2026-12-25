@@ -2,34 +2,21 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>urn:terrasignal:leads:Global</id>
   <title>TerraSignal tasking leads — Global</title>
-  <updated>2026-12-25T00:00:00.000Z</updated>
+  <updated>2026-12-25T06:00:00.000Z</updated>
   <link rel="self" href="https://dchichorro.github.io/terrasignal/data/feed-global.xml"/>
   <author><name>TerraSignal</name></author>
   <entry>
-    <id>urn:terrasignal:USGS_us7000u727</id>
-    <title>[COPERNICUS-READY] Earthquake M7.1, Hokkaido, Japan — €99k tasking</title>
-    <updated>2026-12-21T01:44:07.664Z</updated>
-    <link href="https://dchichorro.github.io/terrasignal/radar.html#event=USGS_us7000u727"/>
-    <category term="earthquake"/>
-    <content type="text">Earthquake M7.1, Hokkaido, Japan — COPERNICUS-READY
-East of Hokkaido, Japan · earthquake · opened 2026-12-18
-Demand 71/100 · tasking gap 57 · serviceable from free data 14
-Free supply: Sentinel-2 last pass 1.6 d ago, 58% cloud
-Recommended: VHR damage assessment (30–50 cm tasking + grading) over ~2,827 km² — indicative €99k
-Location: 44.0264, 147.6085 · https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727</content>
-  </entry>
-  <entry>
-    <id>urn:terrasignal:GDACS_1001357_6</id>
-    <title>[PARTIAL] Tropical cyclone ZITA-26, French Polynesia — €153k tasking</title>
-    <updated>2026-12-22T08:20:34.000Z</updated>
-    <link href="https://dchichorro.github.io/terrasignal/radar.html#event=GDACS_1001357_6"/>
+    <id>urn:terrasignal:CEMS_EMSR942</id>
+    <title>[PARTIAL] Storm in Tuamotu Archipelago, French Polynesia — €153k tasking</title>
+    <updated>2026-12-25T07:48:58.237Z</updated>
+    <link href="https://dchichorro.github.io/terrasignal/radar.html#event=CEMS_EMSR942"/>
     <category term="severe-storms"/>
-    <content type="text">Tropical cyclone ZITA-26, French Polynesia — PARTIAL
-French Polynesia · severe-storms · opened 2026-12-22
-Demand 45.3/100 · tasking gap 35 · serviceable from free data 10
-Free supply: Sentinel-2 last pass 2.6 d ago, 99.7% cloud (free optical passes are cloud-covered)
+    <content type="text">Storm in Tuamotu Archipelago, French Polynesia — PARTIAL
+France · severe-storms · opened 2026-12-22 · Copernicus EMS EMSR942 active
+Demand 100/100 · tasking gap 72 · serviceable from free data 28
+Free supply: Sentinel-2 last pass 0.9 d ago, 100% cloud (free optical passes are cloud-covered)
 Recommended: Commercial SAR tasking (sub-metre, all-weather) over ~5,027 km² — indicative €153k
-Location: -14.9000, -148.9000 · http://www.gdacs.org/report.aspx?eventtype=TC&amp;eventid=1001357</content>
+Location: -15.0985, -147.8962 · https://mapping.emergency.copernicus.eu/activations/EMSR942/</content>
   </entry>
   <entry>
     <id>urn:terrasignal:USGS_us7000u7bn</id>
@@ -39,8 +26,8 @@ Location: -14.9000, -148.9000 · http://www.gdacs.org/report.aspx?eventtype=TC&a
     <category term="earthquake"/>
     <content type="text">Earthquake M5.8, Erciş, Turkey — COPERNICUS-READY
 34 km ESE of Erciş, Turkey · earthquake · opened 2026-12-19
-Demand 73.8/100 · tasking gap 53 · serviceable from free data 21
-Free supply: Sentinel-2 last pass 0.6 d ago, 0.9% cloud
+Demand 72.9/100 · tasking gap 51 · serviceable from free data 22
+Free supply: Sentinel-2 last pass 0.9 d ago, 0.9% cloud · Sentinel-1 last pass -0.1 d ago
 Recommended: VHR damage assessment (30–50 cm tasking + grading) over ~2,827 km² — indicative €99k
 Location: 38.9100, 43.7259 · https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7bn</content>
   </entry>
@@ -52,10 +39,23 @@ Location: 38.9100, 43.7259 · https://earthquake.usgs.gov/earthquakes/eventpage/
     <category term="earthquake"/>
     <content type="text">Earthquake M5.4, Dingxi, China — COPERNICUS-READY
 75 km ENE of Dingxi, China · earthquake · opened 2026-12-13
-Demand 59.7/100 · tasking gap 45 · serviceable from free data 15
-Free supply: Sentinel-2 last pass 0.6 d ago, 76.8% cloud · Sentinel-1 last pass 5.6 d ago (free optical passes are cloud-covered)
+Demand 59/100 · tasking gap 42 · serviceable from free data 17
+Free supply: Sentinel-2 last pass 0.9 d ago, 76.8% cloud · Sentinel-1 last pass 0.9 d ago (free optical passes are cloud-covered)
 Recommended: VHR damage assessment (30–50 cm tasking + grading) over ~2,827 km² — indicative €99k
 Location: 35.8327, 105.3882 · https://earthquake.usgs.gov/earthquakes/eventpage/us7000u61t</content>
+  </entry>
+  <entry>
+    <id>urn:terrasignal:USGS_us7000u727</id>
+    <title>[PARTIAL] Earthquake M7.1, Hokkaido, Japan — €71k tasking</title>
+    <updated>2026-12-21T01:44:07.664Z</updated>
+    <link href="https://dchichorro.github.io/terrasignal/radar.html#event=USGS_us7000u727"/>
+    <category term="earthquake"/>
+    <content type="text">Earthquake M7.1, Hokkaido, Japan — PARTIAL
+East of Hokkaido, Japan · earthquake · opened 2026-12-18
+Demand 70.2/100 · tasking gap 57 · serviceable from free data 13
+Free supply: Sentinel-2 last pass 1.9 d ago, 58% cloud
+Recommended: VHR optical tasking (30–50 cm) over ~2,827 km² — indicative €71k
+Location: 44.0264, 147.6085 · https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727</content>
   </entry>
   <entry>
     <id>urn:terrasignal:GDACS_1583745_1753778</id>
@@ -65,8 +65,8 @@ Location: 35.8327, 105.3882 · https://earthquake.usgs.gov/earthquakes/eventpage
     <category term="earthquake"/>
     <content type="text">Earthquake, United States — COPERNICUS-READY
 United States · earthquake · opened 2026-12-21
-Demand 44.7/100 · tasking gap 32 · serviceable from free data 13
-Free supply: Sentinel-2 last pass 1.6 d ago, 75.3% cloud · Sentinel-1 last pass 0.6 d ago (free optical passes are cloud-covered)
+Demand 44.2/100 · tasking gap 32 · serviceable from free data 12
+Free supply: Sentinel-2 last pass 1.9 d ago, 75.3% cloud · Sentinel-1 last pass 0.9 d ago (free optical passes are cloud-covered)
 Recommended: VHR damage assessment (30–50 cm tasking + grading) over ~2,827 km² — indicative €99k
 Location: 52.2169, -174.9995 · http://www.gdacs.org/report.aspx?eventtype=EQ&amp;eventid=1583745</content>
   </entry>
@@ -78,10 +78,23 @@ Location: 52.2169, -174.9995 · http://www.gdacs.org/report.aspx?eventtype=EQ&am
     <category term="wildfires"/>
     <content type="text">Forest fire, Argentina — TASKING GAP
 Argentina · wildfires · opened 2026-12-22
-Demand 44.9/100 · tasking gap 45 · serviceable from free data 0
+Demand 44.4/100 · tasking gap 44 · serviceable from free data 0
 Free supply: Sentinel-2 no pass (no Sentinel-2 pass in the event window)
 Recommended: VHR optical tasking (30–50 cm) over ~707 km² — indicative €18k
 Location: -40.4780, -63.4330 · http://www.gdacs.org/report.aspx?eventtype=WF&amp;eventid=1034721</content>
+  </entry>
+  <entry>
+    <id>urn:terrasignal:EONET_27295</id>
+    <title>[PARTIAL] Prescribed Fire RX UPPER SHIRTS, Boise, Idaho — €18k tasking</title>
+    <updated>2026-12-07T09:36:00Z</updated>
+    <link href="https://dchichorro.github.io/terrasignal/radar.html#event=EONET_27295"/>
+    <category term="wildfires"/>
+    <content type="text">Prescribed Fire RX UPPER SHIRTS, Boise, Idaho — PARTIAL
+wildfires · opened 2026-12-07
+Demand 71.7/100 · tasking gap 38 · serviceable from free data 34
+Free supply: Sentinel-2 last pass 1.9 d ago, 97.9% cloud · Sentinel-1 last pass 3.9 d ago (free optical passes are cloud-covered)
+Recommended: VHR optical tasking (30–50 cm) over ~707 km² — indicative €18k
+Location: 44.1403, -116.1914 · https://irwin.doi.gov/observer/incidents/2026-IDSWS-001366</content>
   </entry>
   <entry>
     <id>urn:terrasignal:EONET_26661</id>
@@ -91,8 +104,8 @@ Location: -40.4780, -63.4330 · http://www.gdacs.org/report.aspx?eventtype=WF&am
     <category term="wildfires"/>
     <content type="text">Wildfire Little Ridge, Highland, Virginia — PARTIAL
 12 Miles SW from Monterey, VA · wildfires · opened 2026-11-20
-Demand 41.4/100 · tasking gap 22 · serviceable from free data 19
-Free supply: Sentinel-2 last pass 1.6 d ago, 97% cloud · Sentinel-1 last pass 6.6 d ago (free optical passes are cloud-covered)
+Demand 40.9/100 · tasking gap 23 · serviceable from free data 18
+Free supply: Sentinel-2 last pass 1.9 d ago, 97% cloud · Sentinel-1 last pass 6.9 d ago (free optical passes are cloud-covered)
 Recommended: VHR optical tasking (30–50 cm) over ~707 km² — indicative €18k
 Location: 38.3136, -79.7914 · https://irwin.doi.gov/observer/incidents/2026-VAVAF-260139</content>
   </entry>
