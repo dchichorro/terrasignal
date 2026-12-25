@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>urn:terrasignal:leads:Europe</id>
   <title>TerraSignal tasking leads — Europe</title>
-  <updated>2026-12-25T06:00:00.000Z</updated>
+  <updated>2026-12-25T12:00:00.000Z</updated>
   <link rel="self" href="https://dchichorro.github.io/terrasignal/data/feed-eu.xml"/>
   <author><name>TerraSignal</name></author>
   <entry>
@@ -13,8 +13,8 @@
     <category term="earthquake"/>
     <content type="text">Earthquake M5.8, Erciş, Turkey — COPERNICUS-READY
 34 km ESE of Erciş, Turkey · earthquake · opened 2026-12-19
-Demand 72.9/100 · tasking gap 51 · serviceable from free data 22
-Free supply: Sentinel-2 last pass 0.9 d ago, 0.9% cloud · Sentinel-1 last pass -0.1 d ago
+Demand 72.2/100 · tasking gap 51 · serviceable from free data 21
+Free supply: Sentinel-2 last pass 1.2 d ago, 0.9% cloud · Sentinel-1 last pass 0.2 d ago
 Recommended: VHR damage assessment (30–50 cm tasking + grading) over ~2,827 km² — indicative €99k
 Location: 38.9100, 43.7259 · https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7bn</content>
   </entry>
