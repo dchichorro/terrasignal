@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>urn:terrasignal:leads:Global</id>
   <title>TerraSignal tasking leads — Global</title>
-  <updated>2026-12-29T18:00:00.000Z</updated>
+  <updated>2026-12-30T00:00:00.000Z</updated>
   <link rel="self" href="https://dchichorro.github.io/terrasignal/data/feed-global.xml"/>
   <author><name>TerraSignal</name></author>
   <entry>
@@ -13,8 +13,8 @@
     <category term="severe-storms"/>
     <content type="text">Storm in Tuamotu Archipelago, French Polynesia — PARTIAL
 France · severe-storms · opened 2026-12-22 · Copernicus EMS EMSR942 active
-Demand 88.1/100 · tasking gap 61 · serviceable from free data 27
-Free supply: Sentinel-2 last pass 0.4 d ago, 100% cloud (free optical passes are cloud-covered)
+Demand 89/100 · tasking gap 63 · serviceable from free data 26
+Free supply: Sentinel-2 last pass 0.6 d ago, 100% cloud (free optical passes are cloud-covered)
 Recommended: Commercial SAR tasking (sub-metre, all-weather) over ~5,027 km² — indicative €153k
 Location: -15.0985, -147.8962 · https://mapping.emergency.copernicus.eu/activations/EMSR942/</content>
   </entry>
@@ -26,8 +26,8 @@ Location: -15.0985, -147.8962 · https://mapping.emergency.copernicus.eu/activat
     <category term="earthquake"/>
     <content type="text">Earthquake, China — PARTIAL
 China · earthquake · opened 2026-12-26
-Demand 70.7/100 · tasking gap 59 · serviceable from free data 11
-Free supply: Sentinel-2 last pass 1.4 d ago, 100% cloud (free optical passes are cloud-covered)
+Demand 70.2/100 · tasking gap 59 · serviceable from free data 11
+Free supply: Sentinel-2 last pass 1.6 d ago, 100% cloud (free optical passes are cloud-covered)
 Recommended: Commercial SAR tasking (sub-metre, all-weather) over ~2,827 km² — indicative €87k
 Location: 29.0843, 105.6369 · http://www.gdacs.org/report.aspx?eventtype=EQ&amp;eventid=1584449</content>
   </entry>
@@ -39,8 +39,8 @@ Location: 29.0843, 105.6369 · http://www.gdacs.org/report.aspx?eventtype=EQ&amp
     <category term="earthquake"/>
     <content type="text">Earthquake M5.8, Erciş, Turkey — COPERNICUS-READY
 34 km ESE of Erciş, Turkey · earthquake · opened 2026-12-19
-Demand 62.4/100 · tasking gap 45 · serviceable from free data 18
-Free supply: Sentinel-2 last pass 0.4 d ago, 28.5% cloud · Sentinel-1 last pass 4.4 d ago
+Demand 61.9/100 · tasking gap 45 · serviceable from free data 17
+Free supply: Sentinel-2 last pass 0.6 d ago, 28.5% cloud · Sentinel-1 last pass 4.6 d ago
 Recommended: VHR damage assessment (30–50 cm tasking + grading) over ~2,827 km² — indicative €99k
 Location: 38.9100, 43.7259 · https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7bn</content>
   </entry>
@@ -52,8 +52,8 @@ Location: 38.9100, 43.7259 · https://earthquake.usgs.gov/earthquakes/eventpage/
     <category term="earthquake"/>
     <content type="text">Earthquake M7.1, Hokkaido, Japan — COPERNICUS-READY
 East of Hokkaido, Japan · earthquake · opened 2026-12-18
-Demand 60/100 · tasking gap 44 · serviceable from free data 16
-Free supply: Sentinel-2 last pass 1.4 d ago, 78% cloud · Sentinel-1 last pass 1.4 d ago (free optical passes are cloud-covered)
+Demand 59.6/100 · tasking gap 44 · serviceable from free data 16
+Free supply: Sentinel-2 last pass 1.6 d ago, 78% cloud · Sentinel-1 last pass 1.6 d ago (free optical passes are cloud-covered)
 Recommended: VHR damage assessment (30–50 cm tasking + grading) over ~2,827 km² — indicative €99k
 Location: 44.0264, 147.6085 · https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727</content>
   </entry>
@@ -65,8 +65,8 @@ Location: 44.0264, 147.6085 · https://earthquake.usgs.gov/earthquakes/eventpage
     <category term="earthquake"/>
     <content type="text">Earthquake M5.4, Dingxi, China — COPERNICUS-READY
 75 km ENE of Dingxi, China · earthquake · opened 2026-12-13
-Demand 50.5/100 · tasking gap 37 · serviceable from free data 14
-Free supply: Sentinel-2 last pass 0.4 d ago, 38.9% cloud · Sentinel-1 last pass 5.4 d ago
+Demand 50.1/100 · tasking gap 37 · serviceable from free data 14
+Free supply: Sentinel-2 last pass 0.6 d ago, 38.9% cloud · Sentinel-1 last pass 5.6 d ago
 Recommended: VHR damage assessment (30–50 cm tasking + grading) over ~2,827 km² — indicative €99k
 Location: 35.8327, 105.3882 · https://earthquake.usgs.gov/earthquakes/eventpage/us7000u61t</content>
   </entry>
@@ -78,7 +78,7 @@ Location: 35.8327, 105.3882 · https://earthquake.usgs.gov/earthquakes/eventpage
     <category term="earthquake"/>
     <content type="text">Earthquake, Fiji — TASKING GAP
 Fiji · earthquake · opened 2026-12-28
-Demand 47.2/100 · tasking gap 47 · serviceable from free data 0
+Demand 46.9/100 · tasking gap 47 · serviceable from free data 0
 Free supply: Sentinel-2 no pass (no Sentinel-2 pass in the event window)
 Recommended: VHR optical tasking (30–50 cm) over ~2,827 km² — indicative €71k
 Location: -17.9939, -177.8961 · http://www.gdacs.org/report.aspx?eventtype=EQ&amp;eventid=1584752</content>
@@ -91,8 +91,8 @@ Location: -17.9939, -177.8961 · http://www.gdacs.org/report.aspx?eventtype=EQ&a
     <category term="earthquake"/>
     <content type="text">Earthquake, Papua New Guinea — PARTIAL
 Papua New Guinea · earthquake · opened 2026-12-27
-Demand 46.6/100 · tasking gap 38 · serviceable from free data 8
-Free supply: Sentinel-2 last pass 1.4 d ago, 84.3% cloud (free optical passes are cloud-covered)
+Demand 46.3/100 · tasking gap 38 · serviceable from free data 8
+Free supply: Sentinel-2 last pass 1.6 d ago, 84.3% cloud (free optical passes are cloud-covered)
 Recommended: Commercial SAR tasking (sub-metre, all-weather) over ~2,827 km² — indicative €87k
 Location: -3.5039, 148.8987 · http://www.gdacs.org/report.aspx?eventtype=EQ&amp;eventid=1584679</content>
   </entry>
@@ -104,23 +104,10 @@ Location: -3.5039, 148.8987 · http://www.gdacs.org/report.aspx?eventtype=EQ&amp
     <category term="earthquake"/>
     <content type="text">Earthquake, Indonesia — COPERNICUS-READY
 Indonesia · earthquake · opened 2026-12-26
-Demand 45/100 · tasking gap 33 · serviceable from free data 12
-Free supply: Sentinel-2 last pass 1.4 d ago, 62.2% cloud · Sentinel-1 last pass 3.4 d ago (free optical passes are cloud-covered)
+Demand 44.7/100 · tasking gap 33 · serviceable from free data 12
+Free supply: Sentinel-2 last pass 1.6 d ago, 62.2% cloud · Sentinel-1 last pass 3.6 d ago (free optical passes are cloud-covered)
 Recommended: VHR damage assessment (30–50 cm tasking + grading) over ~2,827 km² — indicative €99k
 Location: -6.9537, 123.4662 · http://www.gdacs.org/report.aspx?eventtype=EQ&amp;eventid=1584496</content>
-  </entry>
-  <entry>
-    <id>urn:terrasignal:GDACS_1584383_1754476</id>
-    <title>[PARTIAL] Earthquake, Indonesia — €87k tasking</title>
-    <updated>2026-12-25T22:06:14.000Z</updated>
-    <link href="https://dchichorro.github.io/terrasignal/radar.html#event=GDACS_1584383_1754476"/>
-    <category term="earthquake"/>
-    <content type="text">Earthquake, Indonesia — PARTIAL
-Indonesia · earthquake · opened 2026-12-25
-Demand 43.5/100 · tasking gap 35 · serviceable from free data 8
-Free supply: Sentinel-2 last pass 0.4 d ago, 98.7% cloud (free optical passes are cloud-covered)
-Recommended: Commercial SAR tasking (sub-metre, all-weather) over ~2,827 km² — indicative €87k
-Location: 0.8933, 119.9300 · http://www.gdacs.org/report.aspx?eventtype=EQ&amp;eventid=1584383</content>
   </entry>
   <entry>
     <id>urn:terrasignal:GDACS_1104333_1</id>
@@ -130,8 +117,8 @@ Location: 0.8933, 119.9300 · http://www.gdacs.org/report.aspx?eventtype=EQ&amp;
     <category term="floods"/>
     <content type="text">Flood, Chile — PARTIAL
 Chile · floods · opened 2026-12-25
-Demand 42.2/100 · tasking gap 27 · serviceable from free data 15
-Free supply: Sentinel-2 last pass 3.4 d ago, 56.1% cloud
+Demand 41.9/100 · tasking gap 27 · serviceable from free data 15
+Free supply: Sentinel-2 last pass 3.6 d ago, 56.1% cloud
 Recommended: Commercial SAR tasking (sub-metre, all-weather) over ~1,963 km² — indicative €60k
 Location: -22.0887, -70.1961 · http://www.gdacs.org/report.aspx?eventtype=FL&amp;eventid=1104333</content>
   </entry>
@@ -143,8 +130,8 @@ Location: -22.0887, -70.1961 · http://www.gdacs.org/report.aspx?eventtype=FL&am
     <category term="floods"/>
     <content type="text">Flood, Honduras — PARTIAL
 Honduras · floods · opened 2026-12-25
-Demand 42.2/100 · tasking gap 26 · serviceable from free data 17
-Free supply: Sentinel-2 last pass 3.4 d ago, 40.2% cloud
+Demand 41.9/100 · tasking gap 26 · serviceable from free data 16
+Free supply: Sentinel-2 last pass 3.6 d ago, 40.2% cloud
 Recommended: Commercial SAR tasking (sub-metre, all-weather) over ~1,963 km² — indicative €60k
 Location: 16.3147, -86.5386 · http://www.gdacs.org/report.aspx?eventtype=FL&amp;eventid=1104336</content>
   </entry>
