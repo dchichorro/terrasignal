@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>urn:terrasignal:leads:Global</id>
   <title>TerraSignal tasking leads — Global</title>
-  <updated>2027-01-02T00:00:00.000Z</updated>
+  <updated>2027-01-02T06:00:00.000Z</updated>
   <link rel="self" href="https://dchichorro.github.io/terrasignal/data/feed-global.xml"/>
   <author><name>TerraSignal</name></author>
   <entry>
@@ -13,8 +13,8 @@
     <category term="severe-storms"/>
     <content type="text">Storm in Tuamotu Archipelago, French Polynesia — PARTIAL
 France · severe-storms · opened 2026-12-22 · Copernicus EMS EMSR942 active
-Demand 80.3/100 · tasking gap 65 · serviceable from free data 16
-Free supply: Sentinel-2 last pass 3.6 d ago, 100% cloud (free optical passes are cloud-covered)
+Demand 79.5/100 · tasking gap 65 · serviceable from free data 15
+Free supply: Sentinel-2 last pass 3.9 d ago, 100% cloud (free optical passes are cloud-covered)
 Recommended: Commercial SAR tasking (sub-metre, all-weather) over ~5,027 km² — indicative €153k
 Location: -15.0985, -147.8962 · https://mapping.emergency.copernicus.eu/activations/EMSR942/</content>
   </entry>
@@ -26,8 +26,8 @@ Location: -15.0985, -147.8962 · https://mapping.emergency.copernicus.eu/activat
     <category term="earthquake"/>
     <content type="text">Earthquake M5.8, Erciş, Turkey — COPERNICUS-READY
 34 km ESE of Erciş, Turkey · earthquake · opened 2026-12-19
-Demand 55.9/100 · tasking gap 40 · serviceable from free data 16
-Free supply: Sentinel-2 last pass 1.6 d ago, 50.5% cloud · Sentinel-1 last pass 1.6 d ago
+Demand 55.4/100 · tasking gap 40 · serviceable from free data 15
+Free supply: Sentinel-2 last pass 1.9 d ago, 50.5% cloud · Sentinel-1 last pass 1.9 d ago
 Recommended: VHR damage assessment (30–50 cm tasking + grading) over ~2,827 km² — indicative €99k
 Location: 38.9100, 43.7259 · https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7bn</content>
   </entry>
@@ -39,22 +39,22 @@ Location: 38.9100, 43.7259 · https://earthquake.usgs.gov/earthquakes/eventpage/
     <category term="earthquake"/>
     <content type="text">Earthquake M7.1, Hokkaido, Japan — COPERNICUS-READY
 East of Hokkaido, Japan · earthquake · opened 2026-12-18
-Demand 53.8/100 · tasking gap 40 · serviceable from free data 13
-Free supply: Sentinel-2 last pass 1.6 d ago, 71.5% cloud · Sentinel-1 last pass 4.6 d ago (free optical passes are cloud-covered)
+Demand 53.3/100 · tasking gap 39 · serviceable from free data 14
+Free supply: Sentinel-2 last pass -0.1 d ago, 80.9% cloud · Sentinel-1 last pass 4.9 d ago (free optical passes are cloud-covered)
 Recommended: VHR damage assessment (30–50 cm tasking + grading) over ~2,827 km² — indicative €99k
 Location: 44.0264, 147.6085 · https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727</content>
   </entry>
   <entry>
     <id>urn:terrasignal:GDACS_1585305_1755486</id>
-    <title>[TASKING GAP] Earthquake, South Of Java, Indonesia — €71k tasking</title>
+    <title>[COPERNICUS-READY] Earthquake, South Of Java, Indonesia — €99k tasking</title>
     <updated>2026-12-31T02:32:30.000Z</updated>
     <link href="https://dchichorro.github.io/terrasignal/radar.html#event=GDACS_1585305_1755486"/>
     <category term="earthquake"/>
-    <content type="text">Earthquake, South Of Java, Indonesia — TASKING GAP
+    <content type="text">Earthquake, South Of Java, Indonesia — COPERNICUS-READY
 South Of Java, Indonesia · earthquake · opened 2026-12-31
-Demand 51.6/100 · tasking gap 52 · serviceable from free data 0
-Free supply: Sentinel-2 no pass (no Sentinel-2 pass in the event window)
-Recommended: VHR optical tasking (30–50 cm) over ~2,827 km² — indicative €71k
+Demand 51.1/100 · tasking gap 39 · serviceable from free data 13
+Free supply: Sentinel-2 no pass · Sentinel-1 last pass 0.9 d ago (no Sentinel-2 pass in the event window)
+Recommended: VHR damage assessment (30–50 cm tasking + grading) over ~2,827 km² — indicative €99k
 Location: -9.4194, 111.8264 · http://www.gdacs.org/report.aspx?eventtype=EQ&amp;eventid=1585305</content>
   </entry>
   <entry>
@@ -65,8 +65,8 @@ Location: -9.4194, 111.8264 · http://www.gdacs.org/report.aspx?eventtype=EQ&amp
     <category term="earthquake"/>
     <content type="text">Earthquake, Argentina — COPERNICUS-READY
 Argentina · earthquake · opened 2026-12-30
-Demand 50.6/100 · tasking gap 36 · serviceable from free data 15
-Free supply: Sentinel-2 last pass 2.6 d ago, 0.1% cloud · Sentinel-1 last pass 0.6 d ago
+Demand 50.1/100 · tasking gap 36 · serviceable from free data 14
+Free supply: Sentinel-2 last pass 2.9 d ago, 0.1% cloud · Sentinel-1 last pass 0.9 d ago
 Recommended: VHR damage assessment (30–50 cm tasking + grading) over ~2,827 km² — indicative €99k
 Location: -23.9806, -66.7402 · http://www.gdacs.org/report.aspx?eventtype=EQ&amp;eventid=1585181</content>
   </entry>
@@ -78,23 +78,10 @@ Location: -23.9806, -66.7402 · http://www.gdacs.org/report.aspx?eventtype=EQ&am
     <category term="earthquake"/>
     <content type="text">Earthquake M5.4, Dingxi, China — COPERNICUS-READY
 75 km ENE of Dingxi, China · earthquake · opened 2026-12-13
-Demand 45.3/100 · tasking gap 32 · serviceable from free data 13
-Free supply: Sentinel-2 last pass 1.6 d ago, 10.2% cloud · Sentinel-1 last pass 1.6 d ago
+Demand 44.8/100 · tasking gap 32 · serviceable from free data 13
+Free supply: Sentinel-2 last pass 1.9 d ago, 10.2% cloud · Sentinel-1 last pass 1.9 d ago
 Recommended: VHR damage assessment (30–50 cm tasking + grading) over ~2,827 km² — indicative €99k
 Location: 35.8327, 105.3882 · https://earthquake.usgs.gov/earthquakes/eventpage/us7000u61t</content>
-  </entry>
-  <entry>
-    <id>urn:terrasignal:GDACS_1034828_1</id>
-    <title>[TASKING GAP] Forest fire, Australia — €18k tasking</title>
-    <updated>2027-01-02T00:04:00.000Z</updated>
-    <link href="https://dchichorro.github.io/terrasignal/radar.html#event=GDACS_1034828_1"/>
-    <category term="wildfires"/>
-    <content type="text">Forest fire, Australia — TASKING GAP
-Australia · wildfires · opened 2026-12-31
-Demand 46.5/100 · tasking gap 47 · serviceable from free data 0
-Free supply: Sentinel-2 no pass (no Sentinel-2 pass in the event window)
-Recommended: VHR optical tasking (30–50 cm) over ~707 km² — indicative €18k
-Location: -22.5637, 146.3207 · http://www.gdacs.org/report.aspx?eventtype=WF&amp;eventid=1034828</content>
   </entry>
   <entry>
     <id>urn:terrasignal:EONET_27295</id>
@@ -104,8 +91,8 @@ Location: -22.5637, 146.3207 · http://www.gdacs.org/report.aspx?eventtype=WF&am
     <category term="wildfires"/>
     <content type="text">Prescribed Fire RX UPPER SHIRTS, Boise, Idaho — PARTIAL
 wildfires · opened 2026-12-07
-Demand 55/100 · tasking gap 29 · serviceable from free data 26
-Free supply: Sentinel-2 last pass 1.6 d ago, 93.3% cloud · Sentinel-1 last pass 5.6 d ago (free optical passes are cloud-covered)
+Demand 54.5/100 · tasking gap 29 · serviceable from free data 25
+Free supply: Sentinel-2 last pass 1.9 d ago, 93.3% cloud · Sentinel-1 last pass 5.9 d ago (free optical passes are cloud-covered)
 Recommended: VHR optical tasking (30–50 cm) over ~707 km² — indicative €18k
 Location: 44.1403, -116.1914 · https://irwin.doi.gov/observer/incidents/2026-IDSWS-001366</content>
   </entry>
@@ -117,9 +104,35 @@ Location: 44.1403, -116.1914 · https://irwin.doi.gov/observer/incidents/2026-ID
     <category term="wildfires"/>
     <content type="text">Prescribed Fire NP RX - KINGS LAKE TS, Pend Oreille, Washington — PARTIAL
   · wildfires · opened 2026-12-03
-Demand 48.1/100 · tasking gap 26 · serviceable from free data 22
-Free supply: Sentinel-2 last pass 1.6 d ago, 98.5% cloud · Sentinel-1 last pass 6.6 d ago (free optical passes are cloud-covered)
+Demand 47.6/100 · tasking gap 26 · serviceable from free data 21
+Free supply: Sentinel-2 last pass 1.9 d ago, 98.5% cloud · Sentinel-1 last pass 6.9 d ago (free optical passes are cloud-covered)
 Recommended: VHR optical tasking (30–50 cm) over ~707 km² — indicative €18k
 Location: 48.4165, -117.2070 · https://irwin.doi.gov/observer/incidents/2026-WACOF-001073</content>
+  </entry>
+  <entry>
+    <id>urn:terrasignal:EONET_26865</id>
+    <title>[PARTIAL] Prescribed Fire Ruby Springs RX, Harney, Oregon — €18k tasking</title>
+    <updated>2026-12-01T10:16:00Z</updated>
+    <link href="https://dchichorro.github.io/terrasignal/radar.html#event=EONET_26865"/>
+    <category term="wildfires"/>
+    <content type="text">Prescribed Fire Ruby Springs RX, Harney, Oregon — PARTIAL
+wildfires · opened 2026-12-01
+Demand 44.9/100 · tasking gap 24 · serviceable from free data 21
+Free supply: Sentinel-2 last pass 1.9 d ago, 84.6% cloud · Sentinel-1 last pass 6.9 d ago (free optical passes are cloud-covered)
+Recommended: VHR optical tasking (30–50 cm) over ~707 km² — indicative €18k
+Location: 42.9362, -118.7108 · https://irwin.doi.gov/observer/incidents/2026-ORBUD-002761</content>
+  </entry>
+  <entry>
+    <id>urn:terrasignal:EONET_26793</id>
+    <title>[PARTIAL] Prescribed Fire rx-Scuppernong South, Waukesha, Wisconsin — €18k tasking</title>
+    <updated>2026-11-24T08:15:00Z</updated>
+    <link href="https://dchichorro.github.io/terrasignal/radar.html#event=EONET_26793"/>
+    <category term="wildfires"/>
+    <content type="text">Prescribed Fire rx-Scuppernong South, Waukesha, Wisconsin — PARTIAL
+wildfires · opened 2026-11-24
+Demand 35.7/100 · tasking gap 21 · serviceable from free data 15
+Free supply: Sentinel-2 last pass 2.9 d ago, 93.4% cloud · Sentinel-1 last pass 5.9 d ago (free optical passes are cloud-covered)
+Recommended: VHR optical tasking (30–50 cm) over ~707 km² — indicative €18k
+Location: 42.8928, -88.5082 · https://irwin.doi.gov/observer/incidents/2026-WIWIS-RX3541</content>
   </entry>
 </feed>
